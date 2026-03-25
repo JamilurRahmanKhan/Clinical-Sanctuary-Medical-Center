@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<title>Dr. Sarah Chen | Sanctuary Health Specialist Profile</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          primary: '#1e4298',
+          secondary: '#006684',
+          tertiary: '#00514b',
+          background: '#f6fafe',
+          surface: '#f6fafe',
+          'surface-bright': '#f6fafe',
+          'surface-container-lowest': '#ffffff',
+          'surface-container-low': '#f0f4f8',
+          'surface-container': '#eaeef2',
+          'surface-container-high': '#e4e9ed',
+          'surface-container-highest': '#dfe3e7',
+          'surface-variant': '#dfe3e7',
+          'outline': '#727783',
+          'outline-variant': '#c2c6d4',
+          'on-surface': '#171c1f',
+          'on-surface-variant': '#424752',
+          'on-background': '#171c1f',
+          'error': '#ba1a1a',
+          'error-container': '#ffdad6',
+          'on-error': '#ffffff',
+          'on-error-container': '#93000a'
+        },
+        fontFamily: {
+          headline: ['Manrope', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          label: ['Inter', 'sans-serif']
+        },
+        boxShadow: {
+          soft: '0 20px 60px rgba(30, 66, 152, 0.08)'
+        },
+        borderRadius: {
+          xl: '1rem',
+          '2xl': '1.5rem'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+
+</head>
+<body>
+<div class="page-shell">
+
+<header class="site-header fixed top-0 inset-x-0 z-50 border-b border-white/50 bg-white/80 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3 shrink-0">
+      <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-blue-500 text-white shadow-soft">
+        <span class="material-symbols-outlined">local_hospital</span>
+      </span>
+      <div>
+        <div class="font-headline text-lg font-extrabold tracking-tight text-blue-900 sm:text-xl">Clinical Sanctuary</div>
+        <div class="text-xs font-medium text-slate-500">Unified demo website</div>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+      <a href="index.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+    </nav>
+
+    <div class="hidden items-center gap-3 lg:flex">
+      <a href="contact.html" class="rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+      <a href="doctor-profile.html" class="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700">Book Appointment</a>
+    </div>
+
+    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-blue-200 hover:text-blue-700 lg:hidden" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+      <span class="material-symbols-outlined text-[22px]">menu</span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu hidden border-t border-slate-200 bg-white/95 backdrop-blur-xl lg:hidden">
+    <div class="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-6">
+      <a href="index.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+      <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <a href="contact.html" class="rounded-xl border border-slate-200 px-4 py-3 text-center text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+        <a href="doctor-profile.html" class="rounded-xl bg-primary px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-blue-700">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-content"><main class="pb-20 responsive-prose">
+<!-- Breadcrumb & Header Section -->
+<section class="max-w-screen-2xl mx-auto px-8 mb-12">
+<nav class="flex items-center gap-2 text-sm text-on-surface-variant font-medium mb-8">
+<a class="hover:text-primary transition-colors" href="index.html">Home</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="doctors.html">Doctors</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-primary">Dr. Sarah Chen</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Profile Image Card -->
+<div class="lg:col-span-4 group relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden bg-surface-container-high shadow-xl shadow-on-surface/5">
+<img alt="Dr. Sarah Chen" class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 transition-all duration-700" data-alt="Professional studio portrait of a confident female cardiologist in a white lab coat with a stethoscope, soft clinical background, high-end medical lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDc4Thh1GgwUtUoWLznB0uZZxUOplXAIRDJ2czgu93G2_F22oiU4P_zkyzGY4DZF54-71BEDLts42UfyiQ6w1rJC6u6ocAeh7LIi2Rp_-9hp45pvn9NWdWPu35lsq8sMw9ACCJubgZudf0kFXfFp7DSyrSHwatEuJ_cyHL0FCImcwiaUcB2wbwNSZDbL72vE-_lpQmoV-Q4OWFufxw8XyC0z7fxd0LtwOnke0Yx5kj6WaSQVW8MFagYNp1DsKB0ZLsY65FhTfCRio"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-tertiary text-on-tertiary px-6 py-4 rounded-xl shadow-lg flex items-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<p class="text-[10px] uppercase tracking-widest font-bold opacity-80">Current Status</p>
+<p class="font-bold text-sm leading-none">Available Today</p>
+</div>
+</div>
+</div>
+<!-- Profile Info & CTAs -->
+<div class="lg:col-span-8 space-y-8 lg:pl-4">
+<div class="space-y-2">
+<span class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-fixed text-on-secondary-fixed rounded-full text-xs font-bold tracking-wide">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                            Top Rated Specialist
+                        </span>
+<h1 class="text-5xl lg:text-6xl font-extrabold font-headline tracking-tight text-on-background">Dr. Sarah Chen, <span class="text-primary">MD, PhD</span></h1>
+<p class="text-2xl font-medium text-on-surface-variant">Senior Consultant Cardiologist</p>
+</div>
+<div class="flex flex-wrap gap-12 py-6 border-y border-outline-variant/20">
+<div class="space-y-1">
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant/60">Experience</p>
+<p class="text-xl font-bold text-primary">15+ Years</p>
+</div>
+<div class="space-y-1">
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant/60">Department</p>
+<p class="text-xl font-bold text-primary">Cardiology</p>
+</div>
+<div class="space-y-1">
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant/60">Success Rate</p>
+<p class="text-xl font-bold text-primary">99.2%</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="px-8 py-4 signature-gradient text-on-primary rounded-lg font-bold shadow-xl hover:shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all flex items-center gap-3" href="#appointment-form">
+<span class="material-symbols-outlined">event_available</span>
+                            Book Appointment
+                        </a>
+<button class="px-8 py-4 bg-surface-container-low text-secondary rounded-lg font-bold border border-secondary/10 hover:bg-secondary/5 transition-all flex items-center gap-3">
+<span class="material-symbols-outlined">call</span>
+                            Call Now
+                        </button>
+<button class="px-8 py-4 bg-transparent text-on-surface-variant rounded-lg font-bold border border-outline-variant/30 hover:border-primary/50 transition-all flex items-center gap-3">
+<span class="material-symbols-outlined">chat_bubble</span>
+                            Ask a Question
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Bento Grid -->
+<section class="max-w-screen-2xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Biography & Credentials -->
+<div class="lg:col-span-7 space-y-12">
+<!-- About -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm border border-surface-variant/30">
+<h2 class="text-3xl font-bold font-headline mb-6 flex items-center gap-3">
+<span class="w-8 h-1 bg-tertiary rounded-full"></span>
+                        Heart of Care Philosophy
+                    </h2>
+<div class="prose prose-slate max-w-none text-on-surface-variant leading-relaxed space-y-4">
+<p class="text-lg">Dr. Sarah Chen combines rigorous clinical precision with a deeply empathetic patient-centric approach. With over a decade of experience at leading global heart centers, she believes that true healing begins with listening.</p>
+<p>Specializing in complex cardiovascular conditions, she employs the latest minimally invasive techniques and personalized treatment plans that consider the patient's entire lifestyle, not just their symptoms. Her philosophy focuses on long-term wellness and preventive education as much as acute intervention.</p>
+</div>
+</div>
+<!-- Expertise & Stats -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="font-headline font-bold text-xl mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">medical_services</span>
+                            Core Expertise
+                        </h3>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                Advanced Angioplasty
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                Hypertension Management
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                Heart Failure Therapy
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                Preventive Cardiology
+                            </li>
+</ul>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl">
+<h3 class="font-headline font-bold text-xl mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary">school</span>
+                            Credentials
+                        </h3>
+<div class="space-y-6">
+<div>
+<p class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant/60 mb-1">Education</p>
+<p class="font-semibold text-on-surface">MD, PhD - Harvard Medical School</p>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant/60 mb-1">Board Certification</p>
+<p class="font-semibold text-on-surface">American Board of Internal Medicine</p>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold tracking-widest text-on-surface-variant/60 mb-1">Languages</p>
+<p class="font-semibold text-on-surface">English, Mandarin Chinese</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Patient Reviews -->
+<div class="space-y-6">
+<h2 class="text-3xl font-bold font-headline flex items-center gap-3">
+<span class="w-8 h-1 bg-primary-container rounded-full"></span>
+                        Patient Experiences
+                    </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Review 1 -->
+<div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant text-sm italic mb-6">"Dr. Chen explained everything so clearly. I felt completely at ease before my procedure. Her bedside manner is unparalleled."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-primary">JW</div>
+<div>
+<p class="font-bold text-sm">James Wilson</p>
+<p class="text-[10px] text-on-surface-variant/60">Patient since 2022</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition-shadow">
+<div class="flex gap-1 mb-4">
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-secondary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant text-sm italic mb-6">"Precision care at its finest. She doesn't just treat the heart, she treats the whole person. Truly a leader in her field."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-tertiary">AL</div>
+<div>
+<p class="font-bold text-sm">Amanda Lee</p>
+<p class="text-[10px] text-on-surface-variant/60">Cardiology Patient</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Booking & Schedule -->
+<aside class="lg:col-span-5 space-y-8 sticky top-24">
+<!-- Schedule Grid -->
+<div class="bg-surface-container-highest/30 backdrop-blur-sm p-8 rounded-xl border border-white/50">
+<h3 class="font-headline font-bold text-xl mb-6">Consultation Schedule</h3>
+<div class="grid grid-cols-4 gap-3 mb-8">
+<div class="text-center p-3 bg-white rounded-lg shadow-sm border-2 border-primary">
+<p class="text-[10px] font-bold text-primary uppercase">Mon</p>
+<p class="text-lg font-bold">12</p>
+</div>
+<div class="text-center p-3 bg-white/50 rounded-lg hover:bg-white transition-colors cursor-pointer">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase">Tue</p>
+<p class="text-lg font-bold">13</p>
+</div>
+<div class="text-center p-3 bg-white/50 rounded-lg hover:bg-white transition-colors cursor-pointer">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase">Wed</p>
+<p class="text-lg font-bold">14</p>
+</div>
+<div class="text-center p-3 bg-white/50 rounded-lg hover:bg-white transition-colors cursor-pointer">
+<p class="text-[10px] font-bold text-on-surface-variant uppercase">Thu</p>
+<p class="text-lg font-bold">15</p>
+</div>
+</div>
+<div class="space-y-3">
+<p class="text-sm font-bold text-on-surface-variant mb-4">Available Slots for Oct 12</p>
+<div class="grid grid-cols-2 gap-3">
+<button class="py-3 px-4 bg-white hover:bg-primary hover:text-white rounded-lg text-sm font-bold border border-slate-200 transition-all">09:30 AM</button>
+<button class="py-3 px-4 bg-white hover:bg-primary hover:text-white rounded-lg text-sm font-bold border border-slate-200 transition-all">11:00 AM</button>
+<button class="py-3 px-4 bg-white hover:bg-primary hover:text-white rounded-lg text-sm font-bold border border-slate-200 transition-all">02:15 PM</button>
+<button class="py-3 px-4 bg-primary text-white rounded-lg text-sm font-bold border border-primary transition-all">04:00 PM</button>
+</div>
+</div>
+</div>
+<!-- Booking Form -->
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-2xl shadow-primary/5 border border-primary/10" id="appointment-form">
+<h3 class="font-headline font-bold text-2xl mb-8">Secure Your Session</h3>
+<form class="space-y-5">
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant/60 ml-1">Full Name</label>
+<input class="w-full bg-surface-bright border-none rounded-lg focus:ring-2 focus:ring-primary-tint/20 py-3.5 px-4 text-on-surface placeholder:text-outline-variant" placeholder="Patient Name" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant/60 ml-1">Phone</label>
+<input class="w-full bg-surface-bright border-none rounded-lg focus:ring-2 focus:ring-primary-tint/20 py-3.5 px-4 text-on-surface" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant/60 ml-1">Email</label>
+<input class="w-full bg-surface-bright border-none rounded-lg focus:ring-2 focus:ring-primary-tint/20 py-3.5 px-4 text-on-surface" placeholder="email@provider.com" type="email"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold uppercase tracking-widest text-on-surface-variant/60 ml-1">Reason for Visit</label>
+<select class="w-full bg-surface-bright border-none rounded-lg focus:ring-2 focus:ring-primary-tint/20 py-3.5 px-4 text-on-surface appearance-none">
+<option>Initial Consultation</option>
+<option>Routine Check-up</option>
+<option>Diagnostic Test Result</option>
+<option>Second Opinion</option>
+</select>
+</div>
+<div class="flex gap-4 pt-2">
+<label class="flex-1 cursor-pointer">
+<input checked="" class="hidden peer" name="consult-type" type="radio"/>
+<div class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-slate-100 peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-primary mb-2">person</span>
+<span class="text-xs font-bold">In-person</span>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="hidden peer" name="consult-type" type="radio"/>
+<div class="flex flex-col items-center justify-center p-4 rounded-xl border-2 border-slate-100 peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+<span class="material-symbols-outlined text-primary mb-2">videocam</span>
+<span class="text-xs font-bold">Video Call</span>
+</div>
+</label>
+</div>
+<button class="w-full py-4 mt-4 signature-gradient text-on-primary rounded-lg font-bold shadow-lg hover:shadow-primary/30 transition-all" type="submit">
+                            Confirm Appointment
+                        </button>
+<p class="text-center text-[10px] text-on-surface-variant/50 px-8">By booking, you agree to Sanctuary Health's patient terms and data privacy policies.</p>
+</form>
+</div>
+</aside>
+</section>
+<!-- Related Specialists -->
+<section class="max-w-screen-2xl mx-auto px-8 mt-24">
+<div class="flex items-end justify-between mb-12">
+<div class="space-y-2">
+<h2 class="text-4xl font-extrabold font-headline tracking-tight">Our Cardiology Team</h2>
+<p class="text-on-surface-variant text-lg">World-class experts working together for your health.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 group" href="doctors.html">
+                    View All Specialists
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+<!-- Dr 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Dr. Marcus Thorne" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Modern professional headshot of a male doctor in business casual attire with a clinical background, bright and optimistic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsF2cJVtBOfbkuCL2FpjDe63fn6WOlZRR9ZKhuJ3BLrb2UYMKvhHc66bP54ixP74OxUTA7XXKiKANRueZgUOoK1MO9SRLQcAcekF0RBx968qkiPvQ59ESrIN5q_A6p43h_9o3Xn_BjDRR7pawrPKW1uYbBJWIDaA0Llkbsc-lix3nqc0Xrn43Wi7ejOWe6q1yVGNxVdjPV7qo5LZQmPElge3z-6cyEc6EUC6SumkkxadUT2Kd23sl37Ogh7FpcjQfOGPV1w4i3SoY"/>
+</div>
+<p class="text-xs font-bold text-tertiary uppercase tracking-widest mb-1">Electrophysiologist</p>
+<h4 class="font-headline font-bold text-xl group-hover:text-primary transition-colors">Dr. Marcus Thorne</h4>
+<p class="text-sm text-on-surface-variant">12 Years Exp.</p>
+</div>
+<!-- Dr 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Dr. Elena Rodriguez" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Professional portrait of a female doctor smiling warmly in a modern clinic corridor, soft natural lighting, high-end healthcare feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDo8IfKBo_ZPlo2x15b_j2nacJa8b_1nqDSvhApfQV_hcdllSUg4jcW_zo4AlxLpOnxRJXycUNFQ7Gk31tI5I6IwGT9AbK9X8mGW0mRDpwBdWlDzuIY_lLFM61k7WG4L0TvqKCKvpmO2xQwUJIDBNbIJ55b9Qh1O71TxrhS_MfQWZTXD3dm_zgjLwhkZUXJ1MF9R51H6C98OgmMrE2CLJpVxxXYpDOpyA7LSwjbD-DxurELitxKh-16T0eUW2F9C5wa4gckbAeUPfU"/>
+</div>
+<p class="text-xs font-bold text-tertiary uppercase tracking-widest mb-1">Pediatric Cardiology</p>
+<h4 class="font-headline font-bold text-xl group-hover:text-primary transition-colors">Dr. Elena Rodriguez</h4>
+<p class="text-sm text-on-surface-variant">18 Years Exp.</p>
+</div>
+<!-- Dr 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Dr. David Park" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="Confident male doctor in clinical setting, wearing glasses and a lab coat, looking directly at camera, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt6PXloru1OHlijT9z4ZQHfLqIqinyH67cLH53Ab_6H701aaoYVsqLCqsxxhB-KIa8ef8SxTzE3v_7PfwPapmH_xww_M40sxrsoaRQZ_GdZIhlvMAhcxxg2zzgUBgM6L9VLH1Pzxbgv4toemTg9riQXYPxVeqq9kXAkqr-vH1HvFBR1uloDKAtvR6n8kDxc5QSuzS5_XyriGq55SYsCLxO9uGO97dKQsB1XlBG4DuM0FTeg68Q6Ww5eMpROUxdS5TOBD6WA-Ftmd0"/>
+</div>
+<p class="text-xs font-bold text-tertiary uppercase tracking-widest mb-1">Interventionalist</p>
+<h4 class="font-headline font-bold text-xl group-hover:text-primary transition-colors">Dr. David Park</h4>
+<p class="text-sm text-on-surface-variant">10 Years Exp.</p>
+</div>
+<!-- Dr 4 -->
+<div class="group cursor-pointer">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Dr. Sophia Lang" class="w-full h-full object-cover grayscale-[0.5] group-hover:grayscale-0 transition-all duration-500" data-alt="High-end professional headshot of a female cardiac surgeon in green scrubs, medical equipment softly blurred in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjCzq2I_1gHwja8egOTkX0gPoZ-oOPTSeSla5vLsFlzUVO0dnOfxNWMnKck8X-4xBEh88Xp19-hVQ0lhgg7h-o7GErCjbi1AYtRjPBF-kQ8lY4mFT7DvgMAhCxebDYR2q7YDRHVGva77xTggCShfWUA8xQJvFFiVnmxg2_F-rF8M8vRPcI46qc61VLnPOeUlRNU2RWSW48JGgfjjCr5xdpSTsxmOMvlYrk5AXE5yvniG-oWri-qVP1KGD63s9hSWfCYDKo2MY3wW0"/>
+</div>
+<p class="text-xs font-bold text-tertiary uppercase tracking-widest mb-1">Cardiac Surgeon</p>
+<h4 class="font-headline font-bold text-xl group-hover:text-primary transition-colors">Dr. Sophia Lang</h4>
+<p class="text-sm text-on-surface-variant">22 Years Exp.</p>
+</div>
+</div>
+</section>
+</main></div>
+
+<footer class="mt-20 border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div class="space-y-4">
+      <div class="font-headline text-2xl font-extrabold tracking-tight text-blue-900">Clinical Sanctuary</div>
+      <p class="max-w-sm text-sm leading-6 text-slate-600">A polished multi-page demo website assembled from your provided page designs, now using one shared navigation, footer, and responsive behavior.</p>
+      <div class="flex gap-3">
+        <a href="contact.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">mail</span></a>
+        <a href="blog.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">public</span></a>
+        <a href="doctor-profile.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">event_available</span></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Pages</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="about.html" class="transition hover:text-blue-700">About us</a></li>
+        <li><a href="departments.html" class="transition hover:text-blue-700">Departments & services</a></li>
+        <li><a href="doctors.html" class="transition hover:text-blue-700">Doctors</a></li>
+        <li><a href="facilities.html" class="transition hover:text-blue-700">Facilities</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Explore</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="department-details.html" class="transition hover:text-blue-700">Department details</a></li>
+        <li><a href="packages.html" class="transition hover:text-blue-700">Health packages</a></li>
+        <li><a href="blog.html" class="transition hover:text-blue-700">Health blog</a></li>
+        <li><a href="contact.html" class="transition hover:text-blue-700">Contact & locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Contact</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li>1-800-CLINIC</li>
+        <li>support@clinicalsanctuary.demo</li>
+        <li>24/7 emergency response</li>
+        <li><a href="contact.html" class="font-semibold text-blue-700 transition hover:text-blue-800">See all locations</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-sm text-slate-500 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <p>© 2026 Clinical Sanctuary. Demo frontend project.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="contact.html" class="transition hover:text-blue-700">Privacy</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Terms</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

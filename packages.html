@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<title>Health Packages & Diagnostics | Aura Clinical</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          primary: '#1e4298',
+          secondary: '#006684',
+          tertiary: '#00514b',
+          background: '#f6fafe',
+          surface: '#f6fafe',
+          'surface-bright': '#f6fafe',
+          'surface-container-lowest': '#ffffff',
+          'surface-container-low': '#f0f4f8',
+          'surface-container': '#eaeef2',
+          'surface-container-high': '#e4e9ed',
+          'surface-container-highest': '#dfe3e7',
+          'surface-variant': '#dfe3e7',
+          'outline': '#727783',
+          'outline-variant': '#c2c6d4',
+          'on-surface': '#171c1f',
+          'on-surface-variant': '#424752',
+          'on-background': '#171c1f',
+          'error': '#ba1a1a',
+          'error-container': '#ffdad6',
+          'on-error': '#ffffff',
+          'on-error-container': '#93000a'
+        },
+        fontFamily: {
+          headline: ['Manrope', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          label: ['Inter', 'sans-serif']
+        },
+        boxShadow: {
+          soft: '0 20px 60px rgba(30, 66, 152, 0.08)'
+        },
+        borderRadius: {
+          xl: '1rem',
+          '2xl': '1.5rem'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+
+</head>
+<body>
+<div class="page-shell">
+
+<header class="site-header fixed top-0 inset-x-0 z-50 border-b border-white/50 bg-white/80 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3 shrink-0">
+      <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-blue-500 text-white shadow-soft">
+        <span class="material-symbols-outlined">local_hospital</span>
+      </span>
+      <div>
+        <div class="font-headline text-lg font-extrabold tracking-tight text-blue-900 sm:text-xl">Clinical Sanctuary</div>
+        <div class="text-xs font-medium text-slate-500">Unified demo website</div>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+      <a href="index.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+    </nav>
+
+    <div class="hidden items-center gap-3 lg:flex">
+      <a href="contact.html" class="rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+      <a href="doctor-profile.html" class="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700">Book Appointment</a>
+    </div>
+
+    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-blue-200 hover:text-blue-700 lg:hidden" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+      <span class="material-symbols-outlined text-[22px]">menu</span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu hidden border-t border-slate-200 bg-white/95 backdrop-blur-xl lg:hidden">
+    <div class="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-6">
+      <a href="index.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+      <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <a href="contact.html" class="rounded-xl border border-slate-200 px-4 py-3 text-center text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+        <a href="doctor-profile.html" class="rounded-xl bg-primary px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-blue-700">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-content"><main class="responsive-prose">
+<!-- Hero Section -->
+<section class="relative h-[450px] flex items-center overflow-hidden bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-2 items-center gap-12 z-10">
+<div class="space-y-6">
+<nav class="flex items-center space-x-2 text-sm font-medium text-secondary">
+<a class="hover:underline" href="index.html">Home</a>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-on-surface-variant">Services</span>
+</nav>
+<h1 class="text-5xl lg:text-6xl font-extrabold font-headline tracking-tight text-on-surface leading-tight">
+                        Health Packages &amp; <br/><span class="text-primary">Diagnostics</span>
+</h1>
+<p class="text-lg text-on-surface-variant max-w-lg leading-relaxed">
+                        Comprehensive wellness screenings designed for every stage of life. Precision diagnostics meeting high-end clinical care.
+                    </p>
+</div>
+<div class="hidden lg:block relative h-full">
+<img alt="Clinical Lab" class="rounded-xl shadow-2xl object-cover h-[400px] w-full" data-alt="Modern bright medical laboratory with high-tech diagnostic equipment and a clean professional atmosphere with soft blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF5xK7_3vkOuTEKV3EcFmJLOENQg7hcf6H1h1thyDg2uqoZdPpjl7z9ZJpc7ULmiuy9LDJXG5tvhs1vjxFmWU43-CarTA4ol3qrrzbK5NlIQYDAbSiK_MH6mIcYcRj4V9AK4kLApQTTeVDvGjgMfRoXglq2eo1HTNnJ6wn94VHAQnZWNYRKW_59sRmHH7lMpRk-XwPKaemz87XalqJMdOqZ_jYMJmTw4YMh9_FB17EXOK12zxYMPok5EUTeZdx0htyQEpSUiJqGFM"/>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 translate-x-1/2"></div>
+</section>
+<!-- Benefits Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center p-8 rounded-xl bg-surface-container-lowest transition-all hover:shadow-lg hover:shadow-primary/5">
+<div class="w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl">biotech</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Early Detection</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Identifying health risks before they become clinical concerns.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-xl bg-surface-container-lowest transition-all hover:shadow-lg hover:shadow-primary/5">
+<div class="w-14 h-14 bg-tertiary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-3xl">verified_user</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Expert Reporting</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Validated by senior consultants with years of clinical expertise.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-xl bg-surface-container-lowest transition-all hover:shadow-lg hover:shadow-primary/5">
+<div class="w-14 h-14 bg-primary-fixed rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">bolt</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Fast Results</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Digitally delivered reports within 24-48 hours for most tests.</p>
+</div>
+<div class="flex flex-col items-center text-center p-8 rounded-xl bg-surface-container-lowest transition-all hover:shadow-lg hover:shadow-primary/5">
+<div class="w-14 h-14 bg-surface-container-high rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">precision_manufacturing</span>
+</div>
+<h3 class="font-headline font-bold text-lg mb-2">Accurate Testing</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">NABL accredited labs with advanced automated processing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Health Packages Grid -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-extrabold font-headline text-on-surface">Curated Health Packages</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Select a screening program tailored to your age, gender, and specific medical history.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Basic Checkup -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col h-full shadow-sm">
+<div class="mb-6">
+<h3 class="text-2xl font-bold font-headline mb-2">Basic Checkup</h3>
+<div class="text-primary font-bold text-3xl mb-4">$149</div>
+<p class="text-sm text-on-surface-variant italic">Ideal for annual maintenance for adults under 30.</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Complete Blood Count (CBC)</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Fastings Blood Sugar</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Urine Analysis</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>BMI &amp; Vitals</span>
+</li>
+</ul>
+<button class="w-full py-3 bg-surface-container-high text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all">Book Now</button>
+</div>
+<!-- Executive Checkup -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col h-full shadow-md border-t-4 border-primary scale-105 relative z-10">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</div>
+<div class="mb-6">
+<h3 class="text-2xl font-bold font-headline mb-2">Executive Checkup</h3>
+<div class="text-primary font-bold text-3xl mb-4">$399</div>
+<p class="text-sm text-on-surface-variant italic">Comprehensive screening for busy professionals.</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Full Cardiac Profile (ECG, ECHO)</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Liver &amp; Kidney Function Tests</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Vitamin D &amp; B12 Levels</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Consultation with Physician</span>
+</li>
+</ul>
+<button class="w-full py-3 bg-signature-gradient text-white font-bold rounded-lg shadow-lg shadow-primary/20 hover:opacity-90 transition-all">Book Now</button>
+</div>
+<!-- Women's Health -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col h-full shadow-sm">
+<div class="mb-6">
+<h3 class="text-2xl font-bold font-headline mb-2">Women’s Health</h3>
+<div class="text-primary font-bold text-3xl mb-4">$299</div>
+<p class="text-sm text-on-surface-variant italic">Focused screening for gynecological wellness.</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Mammography / Ultrasound Breast</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Pap Smear Test</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Thyroid Profile (T3, T4, TSH)</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Iron &amp; Calcium Profile</span>
+</li>
+</ul>
+<button class="w-full py-3 bg-surface-container-high text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all">Book Now</button>
+</div>
+<!-- Senior Citizen -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col h-full shadow-sm lg:mt-4">
+<div class="mb-6">
+<h3 class="text-2xl font-bold font-headline mb-2">Senior Citizen</h3>
+<div class="text-primary font-bold text-3xl mb-4">$349</div>
+<p class="text-sm text-on-surface-variant italic">Age-appropriate screening for 60+ wellness.</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Bone Density Scan (DEXA)</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Eye &amp; Hearing Screening</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Lipid Profile &amp; Urea</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Prostate (PSA) for Men</span>
+</li>
+</ul>
+<button class="w-full py-3 bg-surface-container-high text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all">Book Now</button>
+</div>
+<!-- Diabetes Screening -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col h-full shadow-sm lg:mt-4">
+<div class="mb-6">
+<h3 class="text-2xl font-bold font-headline mb-2">Diabetes Screening</h3>
+<div class="text-primary font-bold text-3xl mb-4">$199</div>
+<p class="text-sm text-on-surface-variant italic">Comprehensive blood sugar management profile.</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>HbA1c (Average Sugar)</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Microalbuminuria</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Fundoscopy Eye Exam</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Diabetic Foot Consultation</span>
+</li>
+</ul>
+<button class="w-full py-3 bg-surface-container-high text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all">Book Now</button>
+</div>
+<!-- Cardiac Screening -->
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col h-full shadow-sm lg:mt-4">
+<div class="mb-6">
+<h3 class="text-2xl font-bold font-headline mb-2">Cardiac Screening</h3>
+<div class="text-primary font-bold text-3xl mb-4">$449</div>
+<p class="text-sm text-on-surface-variant italic">Advanced heart health and risk assessment.</p>
+</div>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Treadmill Test (TMT)</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>2D Echocardiogram</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Hs-CRP Cardiac Marker</span>
+</li>
+<li class="flex items-start gap-3 text-sm">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+<span>Cardiologist Consultation</span>
+</li>
+</ul>
+<button class="w-full py-3 bg-surface-container-high text-primary font-bold rounded-lg hover:bg-primary hover:text-white transition-all">Book Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Diagnostic Services Grid -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<span class="text-secondary font-bold text-sm uppercase tracking-widest mb-2 block">Our Expertise</span>
+<h2 class="text-4xl font-extrabold font-headline text-on-surface">Comprehensive Diagnostics</h2>
+</div>
+<p class="text-on-surface-variant lg:text-right">State-of-the-art imaging and laboratory services for precise clinical insights.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">magnification_small</span>
+<h4 class="font-bold text-lg group-hover:text-white">Pathology</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">radiology</span>
+<h4 class="font-bold text-lg group-hover:text-white">Radiology</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">farsight_digital</span>
+<h4 class="font-bold text-lg group-hover:text-white">Ultrasound</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">settings_accessibility</span>
+<h4 class="font-bold text-lg group-hover:text-white">MRI Scan</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">personal_injury</span>
+<h4 class="font-bold text-lg group-hover:text-white">CT Scan</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">ecg_heart</span>
+<h4 class="font-bold text-lg group-hover:text-white">ECG</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">bloodtype</span>
+<h4 class="font-bold text-lg group-hover:text-white">Blood Tests</h4>
+</div>
+<div class="group p-8 bg-surface-container-low rounded-xl hover:bg-primary transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white mb-6 block">health_metrics</span>
+<h4 class="font-bold text-lg group-hover:text-white">Biopsy</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Comparison Table -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-3xl font-extrabold font-headline text-on-surface mb-12 text-center">Package Comparison</h2>
+<div class="overflow-x-auto rounded-xl shadow-sm border border-outline-variant/20">
+<table class="w-full text-left bg-surface-container-lowest border-collapse">
+<thead>
+<tr class="bg-surface-container-high">
+<th class="p-6 font-bold text-on-surface border-b border-outline-variant/30">Test Categories</th>
+<th class="p-6 font-bold text-on-surface border-b border-outline-variant/30">Basic Checkup</th>
+<th class="p-6 font-bold text-on-surface border-b border-outline-variant/30 text-primary">Executive Checkup</th>
+<th class="p-6 font-bold text-on-surface border-b border-outline-variant/30">Senior Citizen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="p-6 border-b border-outline-variant/20 font-medium">Physician Consultation</td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+</tr>
+<tr>
+<td class="p-6 border-b border-outline-variant/20 font-medium">Full Lab Report (CBC/LFT)</td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+</tr>
+<tr>
+<td class="p-6 border-b border-outline-variant/20 font-medium">Cardiac Profile (ECG)</td>
+<td class="p-6 border-b border-outline-variant/20 text-outline-variant"><span class="material-symbols-outlined">close</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+</tr>
+<tr>
+<td class="p-6 border-b border-outline-variant/20 font-medium">Thyroid &amp; Vitamins</td>
+<td class="p-6 border-b border-outline-variant/20 text-outline-variant"><span class="material-symbols-outlined">close</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-outline-variant"><span class="material-symbols-outlined">close</span></td>
+</tr>
+<tr>
+<td class="p-6 border-b border-outline-variant/20 font-medium">Imaging (X-Ray/DEXA)</td>
+<td class="p-6 border-b border-outline-variant/20 text-outline-variant"><span class="material-symbols-outlined">close</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+<td class="p-6 border-b border-outline-variant/20 text-secondary"><span class="material-symbols-outlined">check</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-3xl mx-auto px-8">
+<h2 class="text-3xl font-extrabold font-headline text-on-surface mb-12 text-center">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<div class="p-6 bg-surface-container-low rounded-xl">
+<button class="flex justify-between items-center w-full text-left font-bold text-lg">
+<span>How to prepare for a checkup?</span>
+<span class="material-symbols-outlined text-primary">expand_more</span>
+</button>
+<div class="mt-4 text-on-surface-variant text-sm leading-relaxed">
+                            Wear comfortable clothing, avoid heavy exercise 24 hours prior, and bring any existing medical records for the physician's review.
+                        </div>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl">
+<button class="flex justify-between items-center w-full text-left font-bold text-lg">
+<span>Is fasting required?</span>
+<span class="material-symbols-outlined text-primary">expand_more</span>
+</button>
+<div class="mt-4 text-on-surface-variant text-sm leading-relaxed">
+                            Yes, for most comprehensive packages, a 10-12 hour overnight fast is required for accurate blood sugar and lipid profile results. Only water is allowed.
+                        </div>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl">
+<button class="flex justify-between items-center w-full text-left font-bold text-lg">
+<span>When will I get my reports?</span>
+<span class="material-symbols-outlined text-primary">expand_more</span>
+</button>
+<div class="mt-4 text-on-surface-variant text-sm leading-relaxed">
+                            Digital reports are typically available on the Patient Portal within 24 to 48 hours. Hard copies can be collected from the hospital front desk.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="py-16">
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-signature-gradient rounded-3xl p-12 text-center lg:text-left flex flex-col lg:flex-row items-center justify-between gap-8 relative overflow-hidden">
+<div class="z-10 relative">
+<h2 class="text-3xl md:text-4xl font-extrabold font-headline text-white mb-4">Ready to prioritize your health?</h2>
+<p class="text-on-primary-container text-lg max-w-xl">Book a Diagnostic Test today and take the first step towards a healthier future with our clinical excellence.</p>
+</div>
+<div class="z-10 relative flex flex-col sm:flex-row gap-4">
+<button class="bg-white text-primary px-8 py-4 rounded-xl font-bold hover:bg-surface-container transition-all">
+                            Book a Diagnostic Test
+                        </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-xl font-bold hover:bg-white/20 transition-all">
+                            Call +1 (800) AURA-MED
+                        </button>
+</div>
+<!-- Decorative Circle -->
+<div class="absolute -bottom-24 -right-24 w-96 h-96 bg-white/5 rounded-full"></div>
+</div>
+</div>
+</section>
+</main></div>
+
+<footer class="mt-20 border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div class="space-y-4">
+      <div class="font-headline text-2xl font-extrabold tracking-tight text-blue-900">Clinical Sanctuary</div>
+      <p class="max-w-sm text-sm leading-6 text-slate-600">A polished multi-page demo website assembled from your provided page designs, now using one shared navigation, footer, and responsive behavior.</p>
+      <div class="flex gap-3">
+        <a href="contact.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">mail</span></a>
+        <a href="blog.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">public</span></a>
+        <a href="doctor-profile.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">event_available</span></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Pages</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="about.html" class="transition hover:text-blue-700">About us</a></li>
+        <li><a href="departments.html" class="transition hover:text-blue-700">Departments & services</a></li>
+        <li><a href="doctors.html" class="transition hover:text-blue-700">Doctors</a></li>
+        <li><a href="facilities.html" class="transition hover:text-blue-700">Facilities</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Explore</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="department-details.html" class="transition hover:text-blue-700">Department details</a></li>
+        <li><a href="packages.html" class="transition hover:text-blue-700">Health packages</a></li>
+        <li><a href="blog.html" class="transition hover:text-blue-700">Health blog</a></li>
+        <li><a href="contact.html" class="transition hover:text-blue-700">Contact & locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Contact</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li>1-800-CLINIC</li>
+        <li>support@clinicalsanctuary.demo</li>
+        <li>24/7 emergency response</li>
+        <li><a href="contact.html" class="font-semibold text-blue-700 transition hover:text-blue-800">See all locations</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-sm text-slate-500 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <p>© 2026 Clinical Sanctuary. Demo frontend project.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="contact.html" class="transition hover:text-blue-700">Privacy</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Terms</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

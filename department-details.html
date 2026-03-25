@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<title>Cardiology Department | Clinical Sanctuary</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          primary: '#1e4298',
+          secondary: '#006684',
+          tertiary: '#00514b',
+          background: '#f6fafe',
+          surface: '#f6fafe',
+          'surface-bright': '#f6fafe',
+          'surface-container-lowest': '#ffffff',
+          'surface-container-low': '#f0f4f8',
+          'surface-container': '#eaeef2',
+          'surface-container-high': '#e4e9ed',
+          'surface-container-highest': '#dfe3e7',
+          'surface-variant': '#dfe3e7',
+          'outline': '#727783',
+          'outline-variant': '#c2c6d4',
+          'on-surface': '#171c1f',
+          'on-surface-variant': '#424752',
+          'on-background': '#171c1f',
+          'error': '#ba1a1a',
+          'error-container': '#ffdad6',
+          'on-error': '#ffffff',
+          'on-error-container': '#93000a'
+        },
+        fontFamily: {
+          headline: ['Manrope', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          label: ['Inter', 'sans-serif']
+        },
+        boxShadow: {
+          soft: '0 20px 60px rgba(30, 66, 152, 0.08)'
+        },
+        borderRadius: {
+          xl: '1rem',
+          '2xl': '1.5rem'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+
+</head>
+<body>
+<div class="page-shell">
+
+<header class="site-header fixed top-0 inset-x-0 z-50 border-b border-white/50 bg-white/80 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3 shrink-0">
+      <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-blue-500 text-white shadow-soft">
+        <span class="material-symbols-outlined">local_hospital</span>
+      </span>
+      <div>
+        <div class="font-headline text-lg font-extrabold tracking-tight text-blue-900 sm:text-xl">Clinical Sanctuary</div>
+        <div class="text-xs font-medium text-slate-500">Unified demo website</div>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+      <a href="index.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+    </nav>
+
+    <div class="hidden items-center gap-3 lg:flex">
+      <a href="contact.html" class="rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+      <a href="doctor-profile.html" class="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700">Book Appointment</a>
+    </div>
+
+    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-blue-200 hover:text-blue-700 lg:hidden" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+      <span class="material-symbols-outlined text-[22px]">menu</span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu hidden border-t border-slate-200 bg-white/95 backdrop-blur-xl lg:hidden">
+    <div class="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-6">
+      <a href="index.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+      <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <a href="contact.html" class="rounded-xl border border-slate-200 px-4 py-3 text-center text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+        <a href="doctor-profile.html" class="rounded-xl bg-primary px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-blue-700">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-content"><main class="responsive-prose">
+<!-- Breadcrumb -->
+<nav class="max-w-7xl mx-auto px-8 mb-12">
+<div class="flex items-center gap-2 text-sm font-medium text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="index.html">Home</a>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="departments.html">Departments</a>
+<span class="material-symbols-outlined text-base">chevron_right</span>
+<span class="text-primary font-semibold">Cardiology</span>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 space-y-8">
+<div>
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-fixed-variant text-xs font-bold uppercase tracking-widest mb-4">Center of Excellence</span>
+<h1 class="text-5xl font-headline font-extrabold text-on-surface tracking-tight leading-tight">Cardiology Department</h1>
+</div>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        Setting the global standard in cardiovascular health through advanced diagnostics, minimally invasive interventions, and a compassionate, patient-first philosophy. We treat every heart with the precision of science and the warmth of a sanctuary.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-signature-gradient text-on-primary px-8 py-4 rounded-lg font-manrope font-bold shadow-lg hover:opacity-90 transition-all active:scale-95">
+                            Book Appointment
+                        </button>
+<button class="bg-surface-container-high text-primary px-8 py-4 rounded-lg font-manrope font-bold hover:bg-surface-container-highest transition-all">
+                            Find Specialist
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-7 relative">
+<div class="rounded-xl overflow-hidden aspect-[4/3] shadow-2xl">
+<img alt="Cardiology Department Suite" class="w-full h-full object-cover" data-alt="modern clinical cardiology suite with advanced heart monitoring equipment and glowing digital displays in a clean medical environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfpOFdZzhlDmVKRROcCXtnE8wHmwoUA0iXpSbWxbfUihVaZXmi88K5H7FsvGXRnMc6JrSizy-t4N0byUzbCtqec8TimFdLwnsBvdm-ByY5-j4pvqWUD1xIcntPu_K1CKSMQnYqxA2fvbZYz4UzDpPx1nL8G7zRez1FQKZwFA5x9Ifg1SZWq3K-AtCUmbMsY1EUFsdv726SlQ_KIr7Hh27psaVSt176onWOIEk3WAXN0Tgjwd3tLjt4ztkexA0BVa_Rycq9i5SQK54"/>
+</div>
+<!-- Stats Floating Card -->
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-xl shadow-xl border-l-4 border-primary">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-primary-fixed rounded-lg text-primary">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+<div>
+<p class="text-2xl font-bold font-headline">98%</p>
+<p class="text-sm text-on-surface-variant font-medium">Success Rate</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Overview Section -->
+<section class="bg-surface-container-low py-24 mb-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="max-w-3xl">
+<h2 class="text-3xl font-headline font-bold mb-6">A New Era of Cardiac Care</h2>
+<p class="text-xl text-on-surface-variant leading-relaxed">
+                        At Clinical Sanctuary, our Cardiology Department is more than just a medical unit; it is a holistic ecosystem designed for healing. Our mission is to integrate groundbreaking medical technology with a nurturing environment, ensuring that every patient receives a personalized treatment plan tailored to their unique physiological and emotional needs.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Services & Treatments - Bento Grid -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<h2 class="text-3xl font-headline font-bold mb-12">Expertise &amp; Specialized Treatments</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Large Card -->
+<div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between group hover:bg-primary transition-all duration-300">
+<div>
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary text-4xl mb-6">monitor_heart</span>
+<h3 class="text-2xl font-bold mb-4 group-hover:text-on-primary">Comprehensive Diagnostics</h3>
+<p class="text-on-surface-variant group-hover:text-on-primary-container leading-relaxed">Advanced ECG, 24-hour Holter monitoring, and Stress Testing using the latest AI-assisted analytics for precision diagnosis.</p>
+</div>
+<div class="mt-8">
+<a class="text-primary group-hover:text-on-primary font-bold inline-flex items-center gap-2" href="department-details.html">
+                            Explore Service <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Small Card -->
+<div class="bg-tertiary-container/10 p-8 rounded-xl border border-tertiary-container/20">
+<span class="material-symbols-outlined text-tertiary text-3xl mb-4" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<h3 class="text-xl font-bold mb-2">Angiography</h3>
+<p class="text-on-surface-variant text-sm">State-of-the-art radial access angiography for minimal recovery time and maximum patient comfort.</p>
+</div>
+<!-- Small Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">pacemaker</span>
+<h3 class="text-xl font-bold mb-2">Pacemaker Implantation</h3>
+<p class="text-on-surface-variant text-sm">Leading-edge cardiac rhythm management including leadless pacemaker technologies.</p>
+</div>
+<!-- Small Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">water_pump</span>
+<h3 class="text-xl font-bold mb-2">Heart Valve Repair</h3>
+<p class="text-on-surface-variant text-sm">Minimally invasive TAVI and mitral clip procedures performed by world-class surgeons.</p>
+</div>
+<!-- Small Card -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-primary text-3xl mb-4">emergency</span>
+<h3 class="text-xl font-bold mb-2">Acute Cardiac Care</h3>
+<p class="text-on-surface-variant text-sm">24/7 emergency response for myocardial infarction and acute heart failure.</p>
+</div>
+</div>
+</section>
+<!-- Specialists Section -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="text-3xl font-headline font-bold">Leading Specialists</h2>
+<p class="text-on-surface-variant mt-2">World-renowned experts dedicated to your heart's health.</p>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:underline">
+                    View Full Team <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Doctor Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Dr. Julian Vance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="professional portrait of a senior male cardiologist in a white clinical coat smiling confidently in a modern hospital setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg7LYmHo1Td2FIGdULI3qTo3vDP4ChC25NugNrLU8PYewY3ybDvYJ5c9qJG5SUnfz8rZbZONw0GIGdgaf0rdIcGOxwQtNyU4Gy7OnDjiJ3kyprP0UUFj2T0RmA7z2-uRXk28FGVqsBlSrKWh0ZxIEtsOaKYj74DRwTc2hvBY3hwZXk9xbLYJ4rx5aJUsUagijtnloO5rnl0icPomSrxV1StdKBgu9AUaeM7MoDSN5kBiwGiYw35mTAaIzl_CsZO92S_7LhuCb8U1g"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline">Dr. Julian Vance</h4>
+<p class="text-sm text-primary font-medium mb-4">Senior Interventional Cardiologist</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">15+ Yrs Exp</span>
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">Harvard Fellow</span>
+</div>
+</div>
+</div>
+<!-- Doctor Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Dr. Elena Rodriguez" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="professional portrait of a female cardiologist wearing a stethoscope and professional medical attire in a bright office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwxFwyMD_lAj4M4mME5S3LpO8hat9GjkskHNV_tUQ6nVtLvm5FEQE3nLHuSvNiHTRvb-1qMDHT-xM0FMKTI1qS4oO-K9z6dg8oDnYbdv4lhqWJF6FHvToa5SiZ3Hzc2y6jx2cYTLNZvyu9MCL4Y4Nxp4QPfpqrGAjghcxpzLOFeIXKqHE9t7ohkIfVKdpUgW2kpeadulVrVnEsPfXgGQ9QdqpnUaTtLG-B6lmxOQNCAirDVlli12AYE8k4HF7c9uib-uUHJe4kUNM"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline">Dr. Elena Rodriguez</h4>
+<p class="text-sm text-primary font-medium mb-4">Director of Echocardiography</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">12+ Yrs Exp</span>
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">Imaging Expert</span>
+</div>
+</div>
+</div>
+<!-- Doctor Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Dr. Marcus Thorne" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="portrait of a male cardiac surgeon in blue scrubs with a calm and reassuring expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb8-nVhqIUYn0ULR03qLs5xJ3XqLacAlcj5hVqrGFTSdMhta0Ez1KCTux9dl93CSs0KbDXTzkKMh4VnyKw4EFERyQ_KyFwKngXALqwzwlTNm6bs9t4V8UFEGXyYdE7mlR6roS_LV-W8kqnZ_mAZ21LAOSvwJS4ZzP-Na22OXevYsaLsIvq7yPA6U6ZVQr_loNRijFLjelJfaEYuv-rRR0xJCxAxWSdXXPMW52UIzF-InmUFwEZQMCMwZEpXp2Fu5tFhrJa-0MUYMY"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline">Dr. Marcus Thorne</h4>
+<p class="text-sm text-primary font-medium mb-4">Electrophysiologist</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">20+ Yrs Exp</span>
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">Rhythm Specialist</span>
+</div>
+</div>
+</div>
+<!-- Doctor Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all group">
+<div class="aspect-[4/5] overflow-hidden">
+<img alt="Dr. Sarah Jenkins" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="portrait of a female cardiologist in professional clinical wear, background blurred clinic interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAa0g2KDK2FcavKmP77BLIfj94i6zBS1C_Zq2VFH9rXzS7HTjLa8JQwJieaD4bLPCcKw3ScgCuNHnbrnUdwnzg7z8PZQak-cUtaxF_pw-qdpmIlZYYkpZ164T293lYYC-UxgHNE_YKjb-FGClsHQe7gPpvLah3YyX5OByzvTlvpdsaw_LgJ-IWFqz25l4mKKoMdUUITX9Kw2wkPJZ_CaRwQaE2LJDeBb-iFBR-_nabcSY6VTktcBEOuH4BmclUau9ZVArgAaoF7ns"/>
+</div>
+<div class="p-6">
+<h4 class="text-lg font-bold font-headline">Dr. Sarah Jenkins</h4>
+<p class="text-sm text-primary font-medium mb-4">Pediatric Cardiologist</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">10+ Yrs Exp</span>
+<span class="px-2 py-1 bg-surface-container-high rounded text-[10px] font-bold uppercase">Pediatrics Specialist</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Facilities & Technology -->
+<section class="bg-surface py-24 mb-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="rounded-xl overflow-hidden h-64">
+<img alt="Cardiac ICU" class="w-full h-full object-cover" data-alt="high-tech cardiac ICU with advanced monitoring equipment and ergonomic patient beds in a sterile environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABaeIjKlIT-kJSDnRtnFEssyQMPSHxJGrGNnv8_DSzFdMVKjxCsC9_7REdeEglQNBQ67ALOdNQmLQspYxXjNzTBSntHLpTYXBzkv2pU0kkrsN8rDcmxQ34aNN4G7_oN0uABNj7uNX_gIXS5Gngw3syej35P4-ky_ohJg7hEopYcvnLFAODtUeT8ILcc1PP0kiz7nUDTQxn8qRI5HHeha4LLmkG_kjsLC1wJ0Z83N3IMnWz8T-EsTnM3xJl1UhnfM7KFIjT1z603Rw"/>
+</div>
+<div class="rounded-xl overflow-hidden h-64 mt-8">
+<img alt="3D Echocardiography" class="w-full h-full object-cover" data-alt="close up of a digital medical monitor showing heart rate and vital signs in high resolution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEDNOmb21pddXxYlSfkYxTcZ0EvsjuW1MfYvPLKxTZescZrwFmo67Ppx8lQGce_yc1LzWKJYgRn4msNoeSaH0jDJTtBtQzxJdHxIXoVRteYdQcEr-UUwFiOIUStLbi1nSZAts_6yoOyeJGfhBSp3aQvA_CDsPnPng1-rzp11eIDN192OEtX9DL7TKPT1c6FATyalawwI6Ne4up6wK3q-ABfTlbFikwbD0XYo6hyxKoxvJiLEtPqkxgSNfJkOwumSKpFtnErHBmVsc"/>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-8">
+<h2 class="text-3xl font-headline font-bold">Unparalleled Technology</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">biotech</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">3D Echocardiography Lab</h4>
+<p class="text-on-surface-variant text-sm">Real-time volumetric imaging of the heart to diagnose complex structural diseases with precision.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">monitor_heart</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">Advanced Cardiac ICU</h4>
+<p class="text-on-surface-variant text-sm">Specialized 24-bed intensive care unit equipped with centralized hemodynamic monitoring and bedside dialysis.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">science</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">Hybrid Operating Theater</h4>
+<p class="text-on-surface-variant text-sm">A state-of-the-art environment that combines the features of a traditional OR with high-resolution imaging.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Patient Care Approach -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<h2 class="text-3xl font-headline font-bold mb-4">Our Care Philosophy</h2>
+<p class="text-on-surface-variant">We believe in a "clinical sanctuary" model where the patient's peace of mind is as important as the clinical outcome.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center px-4">
+<div class="w-20 h-20 bg-secondary-container/30 text-secondary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">person_pin_circle</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Personalized Plans</h3>
+<p class="text-on-surface-variant text-sm">Every treatment is uniquely tailored to your genetic profile, lifestyle, and health goals.</p>
+</div>
+<div class="text-center px-4">
+<div class="w-20 h-20 bg-primary-fixed text-primary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Safety First</h3>
+<p class="text-on-surface-variant text-sm">Rigorous safety protocols that exceed international standards for cardiac intervention and post-op care.</p>
+</div>
+<div class="text-center px-4">
+<div class="w-20 h-20 bg-tertiary-container/30 text-tertiary rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Emotional Support</h3>
+<p class="text-on-surface-variant text-sm">Dedicated cardiac counselors to help patients and families navigate the emotional journey of recovery.</p>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="max-w-4xl mx-auto px-8 mb-24">
+<h2 class="text-3xl font-headline font-bold mb-12 text-center">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm" open="">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold text-on-surface">How should I prepare for my first cardiology appointment?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm leading-relaxed">
+                        Please bring a list of your current medications, any recent medical records from other hospitals, and wear comfortable clothing if a stress test is scheduled. It's also helpful to write down any symptoms or family history notes beforehand.
+                    </div>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold text-on-surface">What are the warning signs of a heart attack?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm leading-relaxed">
+                        Common signs include chest pain or pressure, shortness of breath, pain in the jaw or left arm, and sudden nausea. If you experience these, call emergency services immediately.
+                    </div>
+</details>
+<details class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<summary class="flex justify-between items-center p-6 cursor-pointer list-none">
+<span class="font-bold text-on-surface">What is the typical recovery time for a pacemaker implantation?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant text-sm leading-relaxed">
+                        Most patients can return to non-strenuous daily activities within a few days. However, we recommend avoiding heavy lifting or overhead reaching for 4-6 weeks to ensure the leads settle properly.
+                    </div>
+</details>
+</div>
+</section>
+<!-- Related Departments -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="bg-primary text-on-primary rounded-xl p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+<div>
+<h2 class="text-3xl font-headline font-bold mb-2">Need Multidisciplinary Care?</h2>
+<p class="opacity-80">Our cardiology team works seamlessly with other specialized units.</p>
+</div>
+<div class="flex flex-wrap gap-4">
+<a class="px-6 py-3 bg-white/10 hover:bg-white/20 rounded-lg font-bold transition-all" href="department-details.html">Vascular Surgery</a>
+<a class="px-6 py-3 bg-white/10 hover:bg-white/20 rounded-lg font-bold transition-all" href="facilities.html">Diagnostic Imaging</a>
+<a class="px-6 py-3 bg-white/10 hover:bg-white/20 rounded-lg font-bold transition-all" href="facilities.html">Emergency Care</a>
+</div>
+</div>
+</section>
+</main></div>
+
+<footer class="mt-20 border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div class="space-y-4">
+      <div class="font-headline text-2xl font-extrabold tracking-tight text-blue-900">Clinical Sanctuary</div>
+      <p class="max-w-sm text-sm leading-6 text-slate-600">A polished multi-page demo website assembled from your provided page designs, now using one shared navigation, footer, and responsive behavior.</p>
+      <div class="flex gap-3">
+        <a href="contact.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">mail</span></a>
+        <a href="blog.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">public</span></a>
+        <a href="doctor-profile.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">event_available</span></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Pages</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="about.html" class="transition hover:text-blue-700">About us</a></li>
+        <li><a href="departments.html" class="transition hover:text-blue-700">Departments & services</a></li>
+        <li><a href="doctors.html" class="transition hover:text-blue-700">Doctors</a></li>
+        <li><a href="facilities.html" class="transition hover:text-blue-700">Facilities</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Explore</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="department-details.html" class="transition hover:text-blue-700">Department details</a></li>
+        <li><a href="packages.html" class="transition hover:text-blue-700">Health packages</a></li>
+        <li><a href="blog.html" class="transition hover:text-blue-700">Health blog</a></li>
+        <li><a href="contact.html" class="transition hover:text-blue-700">Contact & locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Contact</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li>1-800-CLINIC</li>
+        <li>support@clinicalsanctuary.demo</li>
+        <li>24/7 emergency response</li>
+        <li><a href="contact.html" class="font-semibold text-blue-700 transition hover:text-blue-800">See all locations</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-sm text-slate-500 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <p>© 2026 Clinical Sanctuary. Demo frontend project.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="contact.html" class="transition hover:text-blue-700">Privacy</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Terms</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

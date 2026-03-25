@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<title>Health Blog & News | Aura Clinical</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          primary: '#1e4298',
+          secondary: '#006684',
+          tertiary: '#00514b',
+          background: '#f6fafe',
+          surface: '#f6fafe',
+          'surface-bright': '#f6fafe',
+          'surface-container-lowest': '#ffffff',
+          'surface-container-low': '#f0f4f8',
+          'surface-container': '#eaeef2',
+          'surface-container-high': '#e4e9ed',
+          'surface-container-highest': '#dfe3e7',
+          'surface-variant': '#dfe3e7',
+          'outline': '#727783',
+          'outline-variant': '#c2c6d4',
+          'on-surface': '#171c1f',
+          'on-surface-variant': '#424752',
+          'on-background': '#171c1f',
+          'error': '#ba1a1a',
+          'error-container': '#ffdad6',
+          'on-error': '#ffffff',
+          'on-error-container': '#93000a'
+        },
+        fontFamily: {
+          headline: ['Manrope', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          label: ['Inter', 'sans-serif']
+        },
+        boxShadow: {
+          soft: '0 20px 60px rgba(30, 66, 152, 0.08)'
+        },
+        borderRadius: {
+          xl: '1rem',
+          '2xl': '1.5rem'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+
+</head>
+<body>
+<div class="page-shell">
+
+<header class="site-header fixed top-0 inset-x-0 z-50 border-b border-white/50 bg-white/80 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3 shrink-0">
+      <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-blue-500 text-white shadow-soft">
+        <span class="material-symbols-outlined">local_hospital</span>
+      </span>
+      <div>
+        <div class="font-headline text-lg font-extrabold tracking-tight text-blue-900 sm:text-xl">Clinical Sanctuary</div>
+        <div class="text-xs font-medium text-slate-500">Unified demo website</div>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+      <a href="index.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+    </nav>
+
+    <div class="hidden items-center gap-3 lg:flex">
+      <a href="contact.html" class="rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+      <a href="doctor-profile.html" class="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700">Book Appointment</a>
+    </div>
+
+    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-blue-200 hover:text-blue-700 lg:hidden" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+      <span class="material-symbols-outlined text-[22px]">menu</span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu hidden border-t border-slate-200 bg-white/95 backdrop-blur-xl lg:hidden">
+    <div class="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-6">
+      <a href="index.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+      <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <a href="contact.html" class="rounded-xl border border-slate-200 px-4 py-3 text-center text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+        <a href="doctor-profile.html" class="rounded-xl bg-primary px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-blue-700">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-content"><main class="responsive-prose">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 pt-16 pb-12">
+<div class="relative overflow-hidden rounded-xl bg-surface-container-low p-12 md:p-20 flex flex-col items-center text-center">
+<span class="inline-block px-4 py-1.5 bg-secondary-container/30 text-on-secondary-container text-xs font-bold tracking-widest uppercase rounded-full mb-6">Medical Insights</span>
+<h1 class="font-headline font-extrabold text-5xl md:text-7xl text-on-surface tracking-tight mb-6">Health Blog &amp; News</h1>
+<p class="max-w-2xl text-on-surface-variant text-lg leading-relaxed font-body">
+                    Empowering your wellness journey with expert clinical advice, the latest medical research, and compassionate healthcare stories.
+                </p>
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-tertiary-container/5 rounded-full blur-3xl"></div>
+<div class="absolute -left-20 -top-20 w-80 h-80 bg-primary-container/5 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Category Tabs -->
+<section class="max-w-7xl mx-auto px-8 py-4 overflow-x-auto">
+<div class="flex space-x-2 md:justify-center whitespace-nowrap">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-headline text-sm font-semibold transition-all shadow-sm text-white">All News</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Nutrition</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Child Care</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Heart Health</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Women’s Health</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Orthopedic Care</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Emergency Tips</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-highest text-on-surface-variant font-headline text-sm font-semibold hover:bg-surface-container-high transition-all">Hospital Updates</button>
+</div>
+</section>
+<!-- Featured Article -->
+<section class="max-w-7xl mx-auto px-8 py-16">
+<div class="grid lg:grid-cols-2 gap-0 rounded-xl overflow-hidden editorial-shadow bg-surface-container-lowest">
+<div class="relative h-[400px] lg:h-auto">
+<img alt="Health Blog" class="absolute inset-0 w-full h-full object-cover" data-alt="close-up of a healthcare professional in a white coat holding a stethoscope with soft clinical lighting in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXYffubG-l17D1xm5dRkpAqIT9BlgvCXcSgipLlvAMzsACbXn-vU5wC5fxO_ZbggrUxowTeokAcTxU0sh_6DtaJS0ACeHdNoVIGM19nUhPzQOiUaprdoa8TZNfHuhydacKEygQteqnT5YeKBjP_6t-hytrkFV-ejnd8etHsMCTHLG24SsnN_feZAlMhHPHQGgvokKPp93_gMCjKE-I8tKqMYZpid_k6TFC-frPFdT5Kaf148_uKZfSZxy5Lke7uzN8xBIHDxIraZk"/>
+<div class="absolute top-6 left-6">
+<span class="bg-primary/90 text-on-primary px-4 py-1 text-xs font-bold uppercase tracking-wider rounded-md backdrop-blur-sm text-white">Heart Health</span>
+</div>
+</div>
+<div class="p-10 md:p-16 flex flex-col justify-center">
+<div class="flex items-center text-outline text-xs font-semibold mb-4 space-x-4">
+<span class="flex items-center"><span class="material-symbols-outlined text-sm mr-1" data-icon="calendar_today">calendar_today</span> Oct 24, 2024</span>
+<span class="flex items-center"><span class="material-symbols-outlined text-sm mr-1" data-icon="schedule">schedule</span> 8 min read</span>
+</div>
+<h2 class="font-headline font-bold text-3xl md:text-4xl text-on-surface leading-tight mb-6">The Importance of Preventive Heart Checkups</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                        Understanding your cardiovascular risk factors is the first step toward a longer, healthier life. Discover the specific diagnostic screenings that could save your heart before symptoms even appear.
+                    </p>
+<div class="flex items-center">
+<button class="flex items-center text-primary font-headline font-bold group">
+                            Read Full Article 
+                            <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Blog Grid -->
+<section class="max-w-7xl mx-auto px-8 py-16">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h3 class="font-headline font-bold text-3xl text-on-surface mb-2">Recent Insights</h3>
+<p class="text-on-surface-variant">Stay updated with our latest medical findings and health tips.</p>
+</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden editorial-shadow group">
+<div class="relative h-56 overflow-hidden">
+<img alt="Health Blog" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="vibrant healthy Buddha bowl with avocado, chickpeas, and fresh greens on a clean marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXU38lXbZm5YWf9Uu43PKI9Z5WVNYkN58LA6QLfGmEGthS9je1rkI2ZKiDCztxWtf260sxkhQx5BrR1n3mJFG8H5TRNWWF5D14kz_lZ7jK68ZX18J2PiMDdcio7W1sfy9YfuX3hklhW5bOFLtOIz0TngVyNHmJyG2yqaT0C1b_-Q1KZPmdoyI5Lh2q2Mc8tmxMdHfDRLI35ftr_gx6Uk1zKStcDxe3hi1Es3qftkrjm2YzjVi2YNEycc4q4aXlxBjhlSOhaHJIHjs"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-white/90 text-primary px-3 py-1 text-[10px] font-bold uppercase rounded-md backdrop-blur-sm">Nutrition</span>
+</div>
+</div>
+<div class="p-6">
+<p class="text-[10px] font-bold text-outline-variant uppercase mb-2 tracking-widest">October 22, 2024</p>
+<h4 class="font-headline font-bold text-xl text-on-surface mb-3 leading-snug group-hover:text-primary transition-colors">Fueling for Longevity: The Mediterranean Standard</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6">Why clinical experts continue to recommend plant-forward eating patterns for sustainable metabolic health and vitality.</p>
+<a class="inline-flex items-center text-sm font-bold text-primary" href="blog.html">Learn More <span class="material-symbols-outlined text-sm ml-1" data-icon="chevron_right">chevron_right</span></a>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden editorial-shadow group">
+<div class="relative h-56 overflow-hidden">
+<img alt="Health Blog" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="tender moment of a pediatrician gently checking a small child's heart rate with a colorful stethoscope" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIOCgZYZ6-Yiut2P6c4QPVyNGGN45D9KCFbKFTMCtBW9zUU0U4nNoB0_gEcDCPrbb8YgpzRzCRt9ZdSMHH9R_GxPDqZgUsEiK9QPo7Kk6ZcVdtrTfvOnsVjS9FbDNRDajKBYAMa1qhfQeZwOhRlHtyLg2jeGN1WMsLozjtc9WPag92Nysoe5P1G36MFGyBnboHFuBzK0YFNNin2t5A8aiPsGcdVqxVQMCm-6Ic16xO1W8nlhc-yIfdknFw6VbGsPNlHUt2o3U-e20"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-white/90 text-primary px-3 py-1 text-[10px] font-bold uppercase rounded-md backdrop-blur-sm">Child Care</span>
+</div>
+</div>
+<div class="p-6">
+<p class="text-[10px] font-bold text-outline-variant uppercase mb-2 tracking-widest">October 20, 2024</p>
+<h4 class="font-headline font-bold text-xl text-on-surface mb-3 leading-snug group-hover:text-primary transition-colors">Pediatric Seasonal Safety: Flu Season 101</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6">How to protect your little ones during the winter months with proactive immunity-boosting strategies and early detection.</p>
+<a class="inline-flex items-center text-sm font-bold text-primary" href="blog.html">Learn More <span class="material-symbols-outlined text-sm ml-1" data-icon="chevron_right">chevron_right</span></a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden editorial-shadow group">
+<div class="relative h-56 overflow-hidden">
+<img alt="Health Blog" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="person doing stretching exercises in a bright minimalist gym setting with soft natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOYmPZv92W9sYckummnNkKi1VeaJqimSilWmjfFkljQCUbIlLBSpE7mtAjY8bhPpECG1Wv6hGW9LB_aXB1Dl5UcSWNqEuz2BXxxBtcD-Nn7bL3jGhkQCdKuA-XJhPwIG-qACqU3qQcBzR631ImFk_W0d5as-ON9Dec8du1B8XoX4tBl3MUaMve9t0lqdRj-PX8cBUSmnWBmLdYaaSvYu3oNuNTraVe3pHUqUzom1nhHQG_pINbYMsFyWEX-kuxiE392raoUEuttSc"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-white/90 text-primary px-3 py-1 text-[10px] font-bold uppercase rounded-md backdrop-blur-sm">Orthopedics</span>
+</div>
+</div>
+<div class="p-6">
+<p class="text-[10px] font-bold text-outline-variant uppercase mb-2 tracking-widest">October 18, 2024</p>
+<h4 class="font-headline font-bold text-xl text-on-surface mb-3 leading-snug group-hover:text-primary transition-colors">Joint Mobility in Your 40s: A Clinical Guide</h4>
+<p class="text-on-surface-variant text-sm line-clamp-2 mb-6">Practical advice on maintaining bone density and joint lubrication through targeted exercise and proper ergonomics.</p>
+<a class="inline-flex items-center text-sm font-bold text-primary" href="blog.html">Learn More <span class="material-symbols-outlined text-sm ml-1" data-icon="chevron_right">chevron_right</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Doctor Advice / Expert Column -->
+<section class="max-w-7xl mx-auto px-8 py-24">
+<div class="relative bg-tertiary-container rounded-xl p-8 md:p-16 flex flex-col md:flex-row items-center gap-12 overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="relative w-48 h-48 md:w-64 md:h-64 flex-shrink-0 rounded-full border-4 border-on-tertiary-container/20 overflow-hidden">
+<img alt="Health Blog" class="w-full h-full object-cover" data-alt="professional portrait of a confident male doctor in his 40s with a kind expression and silver hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd7AOywh1nElT83Ljd_HQbyua8Oa0H5Zw2q_uZ44L0Dm4p8AKRPFftGt2y75-pzxGM_o31yzx_llHzjooB7YW3tbbO8RH1VUQZWqypoduYsdLTW8EQ2WQA10cAzz7PthQverW8ybbLTrgw-zkNmgezxgkB1NIm5exFDkq7s5euUj31FOZwrV_xQseHK4-H2Y8Sl-eP2dfDyHSTbrRe8fE5fVqanMNW5lzmK7jbrgm3VIgCVlri_FLWwpnWZ_a4tSJsosw05VQx29o"/>
+</div>
+<div class="relative text-center md:text-left">
+<span class="inline-block bg-on-tertiary-container/10 text-on-tertiary-container px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-6">Expert Column</span>
+<h3 class="font-headline font-bold text-3xl text-on-tertiary-container mb-6 italic leading-relaxed">
+                        "Healthcare is not just about treating disease; it's about fostering a environment where the human body and mind can truly thrive."
+                    </h3>
+<div>
+<p class="font-headline font-bold text-on-tertiary-container text-xl">Dr. Julian Vance</p>
+<p class="text-on-tertiary-container/80 text-sm">Chief of Preventative Medicine, Aura Clinical</p>
+</div>
+<div class="mt-8">
+<a class="inline-flex items-center text-on-tertiary-container font-bold border-b-2 border-on-tertiary-container/30 pb-1 hover:border-on-tertiary-container transition-all" href="blog.html">View Full Series</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Subscription -->
+<section class="max-w-7xl mx-auto px-8 py-16">
+<div class="bg-surface-container-low rounded-xl p-10 md:p-16 text-center max-w-4xl mx-auto">
+<span class="material-symbols-outlined text-primary text-5xl mb-6" data-icon="mail_outline">mail_outline</span>
+<h3 class="font-headline font-bold text-3xl text-on-surface mb-4">Subscribe to Aura HealthTips</h3>
+<p class="text-on-surface-variant mb-10 max-w-lg mx-auto leading-relaxed">
+                    Receive weekly clinical updates, seasonal wellness advice, and exclusive hospital news directly in your inbox.
+                </p>
+<form class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-grow rounded-lg border-none bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 p-4 text-sm font-body" placeholder="Enter your email" type="email"/>
+<button class="signature-gradient text-on-primary font-headline font-bold px-8 py-4 rounded-lg shadow-lg hover:shadow-primary/20 transition-all" type="submit">Subscribe Now</button>
+</form>
+<p class="text-xs text-outline mt-6">Your privacy is safe with us. Unsubscribe at any time.</p>
+</div>
+</section>
+<!-- High Impact CTA -->
+<section class="max-w-7xl mx-auto px-8 py-24">
+<div class="relative overflow-hidden signature-gradient rounded-xl p-12 md:p-20 text-center">
+<div class="absolute inset-0 opacity-10" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC56U15wNhqBni9abbiuwTW-OYe7GpU1uCa1eUEuwt2i61Kc1IA7qz3f2scG169-KefCIeGb3Ega1CaowdFwRl3CU2refqXEHKWAIt6kwXo1PuAM2urflQzXyNijVpVujRxvZCgyBk-6LgkxzmCCvL88huSsHdoqvOS_Pn2VmXpdbtCSPumqtK501Ru8ws5WD88gpiGMESh-4BLVFed0v_27LcgevloCzLEVVUDurhEo_0e1jRkHJdaXW5QvlFP4QYblU0A_V-WUXc');"></div>
+<div class="relative z-10">
+<h2 class="font-headline font-extrabold text-3xl md:text-5xl text-on-primary mb-8 tracking-tight max-w-3xl mx-auto">
+                        Stay Healthy, Stay Informed. Book a Comprehensive Health Checkup
+                    </h2>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-on-primary text-primary px-10 py-4 rounded-lg font-headline font-bold text-lg shadow-xl hover:bg-surface-bright transition-all">Book Now</button>
+<button class="bg-transparent border-2 border-on-primary/30 text-on-primary px-10 py-4 rounded-lg font-headline font-bold text-lg hover:bg-on-primary/10 transition-all">Call Reception</button>
+</div>
+</div>
+</div>
+</section>
+</main></div>
+
+<footer class="mt-20 border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div class="space-y-4">
+      <div class="font-headline text-2xl font-extrabold tracking-tight text-blue-900">Clinical Sanctuary</div>
+      <p class="max-w-sm text-sm leading-6 text-slate-600">A polished multi-page demo website assembled from your provided page designs, now using one shared navigation, footer, and responsive behavior.</p>
+      <div class="flex gap-3">
+        <a href="contact.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">mail</span></a>
+        <a href="blog.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">public</span></a>
+        <a href="doctor-profile.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">event_available</span></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Pages</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="about.html" class="transition hover:text-blue-700">About us</a></li>
+        <li><a href="departments.html" class="transition hover:text-blue-700">Departments & services</a></li>
+        <li><a href="doctors.html" class="transition hover:text-blue-700">Doctors</a></li>
+        <li><a href="facilities.html" class="transition hover:text-blue-700">Facilities</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Explore</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="department-details.html" class="transition hover:text-blue-700">Department details</a></li>
+        <li><a href="packages.html" class="transition hover:text-blue-700">Health packages</a></li>
+        <li><a href="blog.html" class="transition hover:text-blue-700">Health blog</a></li>
+        <li><a href="contact.html" class="transition hover:text-blue-700">Contact & locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Contact</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li>1-800-CLINIC</li>
+        <li>support@clinicalsanctuary.demo</li>
+        <li>24/7 emergency response</li>
+        <li><a href="contact.html" class="font-semibold text-blue-700 transition hover:text-blue-800">See all locations</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-sm text-slate-500 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <p>© 2026 Clinical Sanctuary. Demo frontend project.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="contact.html" class="transition hover:text-blue-700">Privacy</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Terms</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

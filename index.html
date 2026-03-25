@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<title>Clinical Sanctuary Medical Center | Advanced & Compassionate Care</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          primary: '#1e4298',
+          secondary: '#006684',
+          tertiary: '#00514b',
+          background: '#f6fafe',
+          surface: '#f6fafe',
+          'surface-bright': '#f6fafe',
+          'surface-container-lowest': '#ffffff',
+          'surface-container-low': '#f0f4f8',
+          'surface-container': '#eaeef2',
+          'surface-container-high': '#e4e9ed',
+          'surface-container-highest': '#dfe3e7',
+          'surface-variant': '#dfe3e7',
+          'outline': '#727783',
+          'outline-variant': '#c2c6d4',
+          'on-surface': '#171c1f',
+          'on-surface-variant': '#424752',
+          'on-background': '#171c1f',
+          'error': '#ba1a1a',
+          'error-container': '#ffdad6',
+          'on-error': '#ffffff',
+          'on-error-container': '#93000a'
+        },
+        fontFamily: {
+          headline: ['Manrope', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          label: ['Inter', 'sans-serif']
+        },
+        boxShadow: {
+          soft: '0 20px 60px rgba(30, 66, 152, 0.08)'
+        },
+        borderRadius: {
+          xl: '1rem',
+          '2xl': '1.5rem'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+
+</head>
+<body>
+<div class="page-shell">
+
+<header class="site-header fixed top-0 inset-x-0 z-50 border-b border-white/50 bg-white/80 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+  <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3 shrink-0">
+      <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-700 to-blue-500 text-white shadow-soft">
+        <span class="material-symbols-outlined">local_hospital</span>
+      </span>
+      <div>
+        <div class="font-headline text-lg font-extrabold tracking-tight text-blue-900 sm:text-xl">Clinical Sanctuary</div>
+        <div class="text-xs font-medium text-slate-500">Unified demo website</div>
+      </div>
+    </a>
+
+    <nav class="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+      <a href="index.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="relative text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+    </nav>
+
+    <div class="hidden items-center gap-3 lg:flex">
+      <a href="contact.html" class="rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+      <a href="doctor-profile.html" class="rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-900/15 transition hover:-translate-y-0.5 hover:bg-blue-700">Book Appointment</a>
+    </div>
+
+    <button id="menuToggle" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:border-blue-200 hover:text-blue-700 lg:hidden" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Toggle menu">
+      <span class="material-symbols-outlined text-[22px]">menu</span>
+    </button>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu hidden border-t border-slate-200 bg-white/95 backdrop-blur-xl lg:hidden">
+    <div class="mx-auto flex max-w-7xl flex-col px-4 py-4 sm:px-6">
+      <a href="index.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Home</a><a href="about.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>About</a><a href="departments.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Departments</a><a href="doctors.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Doctors</a><a href="facilities.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Facilities</a><a href="packages.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Packages</a><a href="blog.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Blog</a><a href="contact.html" class="block px-4 py-3 text-sm font-semibold text-slate-700 transition hover:text-blue-700" data-nav-link>Contact</a>
+      <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <a href="contact.html" class="rounded-xl border border-slate-200 px-4 py-3 text-center text-sm font-semibold text-slate-700 transition hover:border-blue-200 hover:text-blue-700">Contact</a>
+        <a href="doctor-profile.html" class="rounded-xl bg-primary px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-blue-700">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-content"><main class="responsive-prose">
+<!-- 3. Hero Section -->
+<div class="mx-auto mb-4 max-w-7xl rounded-2xl bg-error px-4 py-3 text-sm font-medium text-white shadow-soft sm:px-6">
+<div class="flex items-center gap-6">
+<span class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">emergency</span>
+                Emergency hotline: 1-800-CLINIC
+            </span>
+<span class="hidden md:flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">clinical_notes</span>
+                24/7 care
+            </span>
+<span class="hidden lg:flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">airport_shuttle</span>
+                Ambulance services
+            </span>
+</div>
+<a class="underline underline-offset-4 hover:opacity-80 transition-opacity" href="tel:1800254642">Call Now</a>
+</div><section class="relative px-8 py-20 lg:py-32 overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 space-y-8 z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant text-sm font-bold tracking-wide uppercase">Premier Medical Excellence</span>
+<h1 class="text-5xl lg:text-7xl font-extrabold text-on-surface leading-[1.1] tracking-tight font-headline">
+                        Advanced Care, <br/><span class="text-primary">Compassionate</span> Treatment
+                    </h1>
+<p class="text-lg text-on-surface-variant max-w-xl leading-relaxed">
+                        Experience world-class healthcare where cutting-edge technology meets a gentle human touch. Our sanctuary is dedicated to your complete well-being and recovery.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="signature-gradient text-on-primary px-8 py-4 rounded-xl font-bold text-lg hover:shadow-lg transition-all flex items-center gap-3 active:scale-95">
+                            Book Appointment
+                            <span class="material-symbols-outlined">calendar_month</span>
+</button>
+<button class="bg-surface-container-low text-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-surface-container-high transition-all flex items-center gap-3 active:scale-95">
+                            Find a Doctor
+                            <span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="w-full h-[500px] lg:h-[600px] rounded-xl overflow-hidden shadow-2xl rotate-1 lg:rotate-3 hover:rotate-0 transition-transform duration-700">
+<img alt="Home" class="w-full h-full object-cover" data-alt="Modern clinical environment with a friendly doctor in a white coat smiling at a patient in a sunlit futuristic hospital corridor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBE-m6XLqqQUXvExJ86-12UvehW4EPmPenhNqQaP0HkFBphzOAfeVWPOkkbjjE74UO_jaADhMD4pCv5Yaksu4RNZyKvlmn_GJnVp-9DH0YkmMshnCJD0QmF7vBEWV5BScYRm1ok2tONobSMhXZ2AYWPIDUPMg2V0qkW0X4uN1jY87ylgx14nGFoF7uEJyjpKzjWr2EntFPQaDJZubs13HWB6vQHQvef6fhlhcxb3HfnMJsLKKg4SvSZxerHMfoLbpDY8HP7QptNp8"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-xl shadow-xl flex items-center gap-4 border border-outline-variant/20 max-w-xs">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container">verified</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">JCI Accredited</p>
+<p class="text-sm text-on-surface-variant">Global standard for clinical safety and patient care.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 pointer-events-none"></div>
+</section>
+<!-- 4. Quick Actions -->
+<section class="px-8 py-12 -mt-16 relative z-20">
+<div class="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-6 gap-4">
+<a class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center" href="doctor-profile.html">
+<span class="material-symbols-outlined text-primary text-3xl mb-3 block group-hover:scale-110 transition-transform">event_available</span>
+<span class="font-bold text-sm text-on-surface font-headline">Book Appointment</span>
+</a>
+<a class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center" href="doctors.html">
+<span class="material-symbols-outlined text-primary text-3xl mb-3 block group-hover:scale-110 transition-transform">person_search</span>
+<span class="font-bold text-sm text-on-surface font-headline">Find Doctor</span>
+</a>
+<a class="group bg-error-container p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center" href="departments.html">
+<span class="material-symbols-outlined text-error text-3xl mb-3 block group-hover:scale-110 transition-transform">medical_services</span>
+<span class="font-bold text-sm text-on-surface font-headline">Emergency Care</span>
+</a>
+<a class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center" href="index.html">
+<span class="material-symbols-outlined text-primary text-3xl mb-3 block group-hover:scale-110 transition-transform">biotech</span>
+<span class="font-bold text-sm text-on-surface font-headline">Lab Reports</span>
+</a>
+<a class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center" href="departments.html">
+<span class="material-symbols-outlined text-primary text-3xl mb-3 block group-hover:scale-110 transition-transform">domain</span>
+<span class="font-bold text-sm text-on-surface font-headline">Departments</span>
+</a>
+<a class="group bg-surface-container-lowest p-6 rounded-xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 text-center" href="contact.html">
+<span class="material-symbols-outlined text-primary text-3xl mb-3 block group-hover:scale-110 transition-transform">contact_support</span>
+<span class="font-bold text-sm text-on-surface font-headline">Contact</span>
+</a>
+</div>
+</section>
+<!-- 5. Departments Preview -->
+<section class="px-8 py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-3xl font-extrabold text-on-surface font-headline mb-4">Specialized Departments</h2>
+<p class="text-on-surface-variant max-w-lg">Expert care across all major medical disciplines, led by globally recognized clinical specialists.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all group" href="departments.html">
+                        View All Departments
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Cards -->
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">favorite</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Cardiology</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">Advanced heart care including surgical and non-invasive procedures.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">psychology</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Neurology</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">Specialized treatment for brain, spine, and nervous system disorders.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">child_care</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Pediatrics</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">Dedicated healthcare for infants, children, and adolescents.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">skeleton</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Orthopedics</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">Comprehensive care for bones, joints, and musculoskeletal health.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">female</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Gynecology</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">Holistic women's health services from wellness to maternity.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">e911_emergency</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Emergency</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">Rapid response trauma care and life-saving interventions.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">microbiology</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Diagnostics</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">High-precision laboratory testing and radiologic imaging.</p>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl group hover:bg-primary transition-colors duration-500">
+<div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white text-3xl transition-colors">surgical</span>
+</div>
+<h3 class="text-xl font-bold mb-2 group-hover:text-white transition-colors">Surgery</h3>
+<p class="text-on-surface-variant text-sm group-hover:text-white/80 transition-colors">State-of-the-art operative theaters and robotic surgery systems.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Why Choose Us -->
+<section class="px-8 py-32 bg-surface">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-20 items-center">
+<div class="flex-1">
+<div class="relative w-full aspect-square max-w-md">
+<div class="absolute inset-0 bg-primary rounded-3xl -rotate-6"></div>
+<img alt="Home" class="absolute inset-0 w-full h-full object-cover rounded-3xl shadow-2xl transition-transform hover:-translate-y-2 hover:translate-x-2 duration-500" data-alt="A smiling medical team of diverse doctors standing together in a bright modern hospital lobby looking confident and professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjwapyy0iqQYPqY7IjrMH6tAp3nZJhI1-5cUKjrqjvb6mt35gI_i1RV9kjoMOdoDHBaSxV5M_CPNWxK0T2CEDKzdBXLS6rocnRDndUbzPewtHlNuJeP2iAoDAJXLM6xsHG2UE7MpWogAjqrPkDzq7pNlNEfzfJDlDNWRZpKvc7R_0ehuuHlMjbrKHskwKiGcHKb8hl7Nt1ZBglB-7kSxesw9O-sjEJUpu9S5N2Kyjsl_SZloT2QLkhcbRLWuyIxCaRiSOf4uxkBfU"/>
+</div>
+</div>
+<div class="flex-1 space-y-12">
+<div>
+<h2 class="text-4xl font-extrabold text-on-surface font-headline mb-6">Why Choose Our Sanctuary?</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">We redefine medical excellence through a unique blend of high-end technology and personalized human care.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex items-start gap-4">
+<div class="text-tertiary">
+<span class="material-symbols-outlined text-4xl">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-1">Expert Doctors</h4>
+<p class="text-sm text-on-surface-variant">Top-tier specialists with international medical certifications.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="text-tertiary">
+<span class="material-symbols-outlined text-4xl">alarm_on</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-1">24/7 Emergency</h4>
+<p class="text-sm text-on-surface-variant">Round-the-clock availability for critical care response.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="text-tertiary">
+<span class="material-symbols-outlined text-4xl">precision_manufacturing</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-1">Modern Equipment</h4>
+<p class="text-sm text-on-surface-variant">Latest robotic surgery and high-resolution imaging suites.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="text-tertiary">
+<span class="material-symbols-outlined text-4xl">volunteer_activism</span>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-1">Patient-Centered</h4>
+<p class="text-sm text-on-surface-variant">Concierge-style services focused on your comfort.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Doctors Preview -->
+<section class="px-8 py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="text-4xl font-extrabold text-on-surface font-headline">Meet Our Elite Specialists</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Your health is in the hands of the industry's most respected medical professionals.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Doctor Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+<div class="h-80 overflow-hidden relative">
+<img alt="Home" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110" data-alt="Portrait of a female senior cardiology specialist wearing professional attire and a stethoscope in a bright studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk5CTQ643f8AblYjLXBUOkIQsaRmUAIQh21mIQESp1oJpbo9_bRqHhbP0IfYmQjwAYvtf6DkeF4s6dCACdzeyKFhljCq8WHX0SGE_db59D051W56nkbXuP99uCAMSknOCHTHIwICNUeiizX3DvOVtSqn3LaW5gEvtDKTSWvLVLRZqNC6xbdFp3Vm-mDMl_OK8mV5GjfEAub2wxLqX3S1DD5lC2JQ1XHq-4-Qz9G-ad49nxXIQoVvin-kN-Z7xDgwaLOtFCtg9egWc"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold">Cardiologist</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-headline mb-1">Dr. Elena Rodriguez</h3>
+<p class="text-sm text-on-surface-variant mb-4">MBBS, MD - Cardiology, 15+ Yrs Exp.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-bold hover:bg-primary hover:text-white transition-colors active:scale-95">Book Consult</button>
+</div>
+</div>
+<!-- Doctor Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+<div class="h-80 overflow-hidden relative">
+<img alt="Home" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110" data-alt="Close up portrait of a male neurologist with a professional expression in a clean hospital environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX9kXG6dVKELRvgYK0Vqp3W0OXO1zD0eMJmhFNXatKDcfgR35cuglVj25ald1ry5WSd6MF5kiiZGSdRR6DhgBvllYipJML0f4I0d3kf0tX5NdM1ZFWRqoe0ifLUlKxQD8LR0l-5-LZ2cbwyuQXZISo1kadSdt4WODt8Q9eeIsntfF4xsnKMCFaRwoMykw9nBrj7oBltyJm72B9KvYL6mfn-hMI3JCkbFDq4zzU-VJYKqBJ-2Pv9W-gbOiNTA8zcDylqJnyRWaTB0U"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold">Neurologist</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-headline mb-1">Dr. Julian Sterling</h3>
+<p class="text-sm text-on-surface-variant mb-4">M.S., Neurosciences, 12+ Yrs Exp.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-bold hover:bg-primary hover:text-white transition-colors active:scale-95">Book Consult</button>
+</div>
+</div>
+<!-- Doctor Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+<div class="h-80 overflow-hidden relative">
+<img alt="Home" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110" data-alt="Cheerful female pediatrician in a colorful doctor's coat holding a digital tablet in a kid-friendly clinic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX9dKYEaW68d3cfNKbDaIKrHvBlf4DaOhME-DvPbcCtlba1dHBXQT7EdA3pZ-_5QznJ2E-eqy9S0sglTyHlZhF1Tm3U8QBI3Ho8FMn3QK0wKjVMN-pU3pdRFoLeAJmm3mHsao337lrNCDzMDSmA6ppywQl1SviZXDVKUuIQsxR6TraD1dcsezI6SnAfu1AWZ-Zslsx46Y6fpXd0C8TB0cM9she06J88bHktPylatdfKSTd6Ejx9kjOwhcXXIFlXbngX6cCpvHGa0U"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold">Pediatrician</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-headline mb-1">Dr. Sarah Chen</h3>
+<p class="text-sm text-on-surface-variant mb-4">MD, Child Health Specialist, 10+ Yrs Exp.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-bold hover:bg-primary hover:text-white transition-colors active:scale-95">Book Consult</button>
+</div>
+</div>
+<!-- Doctor Card -->
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow group">
+<div class="h-80 overflow-hidden relative">
+<img alt="Home" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-110" data-alt="Middle-aged male surgeon with expertise in orthopedics standing in a high-tech operating theater prep room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx1JAeiIanSn978Ya5HyCxDcUaJTL5kaAbdOdoJfTUZ-V_xR6OlGU8piwLy5EJYMJiEnOgz1u0PEKV8hU3T6vqY76Wvx8VQY5vQLGVehMu9dTQQv3zfCXRu5ll11FLckFDDr2GQ_KpPp8IdAiPnSFbi4V-USVDQqgdKI9h2LVHFcMCY4khuqLRoc2rWcxoIEbEvLvKV_G04KNlKcXjt-i4E-XcOuxJKZEzm7F55XE3oOZpQxMPjtoBwgnrIxgUnz2w1S1W52xHlo0"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold">Orthopedic Surgeon</span>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-headline mb-1">Dr. Marcus Vance</h3>
+<p class="text-sm text-on-surface-variant mb-4">MCh Orth, Trauma Expert, 20+ Yrs Exp.</p>
+<button class="w-full py-2 border border-primary text-primary rounded-lg font-bold hover:bg-primary hover:text-white transition-colors active:scale-95">Book Consult</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Emergency/Ambulance Banner -->
+<section class="px-8 py-16">
+<div class="max-w-7xl mx-auto rounded-xl overflow-hidden signature-gradient text-on-primary relative">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[300px] leading-none">emergency</span>
+</div>
+<div class="relative z-10 p-12 lg:p-16 flex flex-col lg:flex-row items-center gap-12">
+<div class="flex-1 space-y-6">
+<div class="inline-flex items-center gap-2 bg-white/20 px-4 py-1 rounded-full font-bold text-sm tracking-wider uppercase">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+                            Urgent Response
+                        </div>
+<h2 class="text-4xl lg:text-5xl font-extrabold font-headline leading-tight">Emergency? Our Specialized Units are Ready 24/7.</h2>
+<p class="text-white/80 text-lg max-w-xl">Fully-equipped high-care ambulances and trauma specialists available on a single call. Average response time under 10 minutes.</p>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-6">
+<div class="bg-white p-8 rounded-xl text-primary text-center shadow-2xl">
+<p class="text-sm font-bold uppercase tracking-widest mb-1 text-on-surface-variant">Emergency Hotline</p>
+<p class="text-5xl font-extrabold font-headline">1-800-CLINIC</p>
+</div>
+<button class="bg-error text-on-error px-10 py-5 rounded-xl font-extrabold text-xl shadow-lg hover:scale-105 transition-all flex items-center gap-3 active:scale-95">
+<span class="material-symbols-outlined">call</span>
+                            Request Ambulance
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Facilities Section -->
+<section class="px-8 py-24 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="flex-1 order-2 lg:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<img alt="Home" class="rounded-xl w-full h-64 object-cover" data-alt="High-tech intensive care unit room with advanced monitoring systems and sterile environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDplQBGf1FNcQHqIzM3cKbwnNqykFE_UNKz-rU6K32i5qnFcYCEANk3pGW5Oq2IlLU_Wi2PZvpuIUHPJKkTiDAbmQq6LDFcm4Wg9LrxZw6apYuIYC78fKem_QGk244jBfBMnBQp7THp7pIHtHZIptjkx3u_hhHw4-kuRXCNEMYsBdScviNMCs__x3Km5RUjp-8LEYjqwpFETvmilH1rTePtXkWVjLr1UH9pI926CvOXPTIVymsLCaN6BbMtXzXv_le499PBHEOe1Y"/>
+<img alt="Home" class="rounded-xl w-full h-48 object-cover" data-alt="Clean and modern laboratory with high-resolution microscopes and medical testing equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnszMNjQDGl9jp9Ssfia_ebvMqobWXZkLGKm2yrnMB4EzCCbaKUvMiwz_u0-yWEQD28G1MDCOBv2ilhacu6AKflP0wFuEc5f61-mgWA3Fk3tcTPsjI6-Gq1EnlkctPcQ-I_0gvA1vFoEzajnsFkEHFaLc_s8O3frwCZzgWdGVGYQbbUCSXSzrkjZbdnvNL2fdD88uUgv0FzyKfLfcSTvgdUMSiEScg-aEbyIU9IzBEeGBqkFI89gHtwkaNXVHIskkL0GSwRTUOdHQ"/>
+</div>
+<div class="space-y-4">
+<img alt="Home" class="rounded-xl w-full h-48 object-cover" data-alt="Wide shot of a peaceful and architectural hospital lobby with large windows and comfortable seating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH7Lte35fTkE4ZXymvk6iR9KfvnzH9PLmW4ZfIqfWQiuM9aP-6ZRIf-wMyfgKFi-Ilz-11npgTvc4cCTeemznUr4flEUleKsLnNYpEaS8FJLr0sRU5EG9RNTTnbi8PNxqd1XV3HJnw7gKEBy90Ei-S_tzTnIOlQA3TRL5Y7EEZsCEttODTMRcYKftgtyH37i20HSBomkhksZlfO_X-EIEmzCO_iCEr43HbrQCuXSdVuLpLZhPXa2Z_fvT12m1bZe0W2wl4ohlJrkw"/>
+<img alt="Home" class="rounded-xl w-full h-64 object-cover" data-alt="Modern operating theater with surgical lights and robotic surgical arms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqyh9Jwl-XB7SuPtzNjfpewTQqxaFI-CYsbcghtZicpzludWFiMfn3wo3XFUsKzwNV3J8vn4_nsUOIrP1v8DGBSDI96H5kf2uzlNsO8JD-G12mJLAle5LQfDEaBsiw9__lftAa5o-z5vOlaR40_LFSFbEBoo_y_7UE9ttGxHXzR_SvahA2ryuQ4yB8662il0YOBNA1YGANrAj473-u1JWAAoASSlobNp4DWkQreNsP7FuIsceWwBQCo9FcOomB8RtNCG_cYT71d2o"/>
+</div>
+</div>
+</div>
+<div class="flex-1 order-1 lg:order-2 space-y-8">
+<h2 class="text-4xl font-extrabold font-headline text-on-surface">World-Class Facilities for Your Recovery</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">Our clinical environment is meticulously designed to optimize healing and provide clinical professionals with the tools they need for surgical precision.</p>
+<ul class="space-y-6">
+<li class="flex gap-4 items-start">
+<div class="bg-secondary-container text-on-secondary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">vital_signs</span>
+</div>
+<div>
+<h5 class="font-bold text-lg">Level-1 Trauma &amp; ICU</h5>
+<p class="text-on-surface-variant">24/7 critical care units with personalized patient monitoring systems.</p>
+</div>
+</li>
+<li class="flex gap-4 items-start">
+<div class="bg-secondary-container text-on-secondary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+</div>
+<div>
+<h5 class="font-bold text-lg">Hybrid Operation Theaters</h5>
+<p class="text-on-surface-variant">Minimally invasive surgical suites equipped with robotic assistants.</p>
+</div>
+</li>
+<li class="flex gap-4 items-start">
+<div class="bg-secondary-container text-on-secondary-container p-2 rounded-lg">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+<div>
+<h5 class="font-bold text-lg">Advanced Diagnostics</h5>
+<p class="text-on-surface-variant">3T MRI, 128-Slice CT, and fully automated diagnostic pathology labs.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Health Packages -->
+<section class="px-8 py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="text-3xl font-extrabold text-on-surface font-headline mb-4">Wellness &amp; Health Packages</h2>
+<p class="text-on-surface-variant max-w-lg">Prevention is the best cure. Choose from our curated diagnostic plans.</p>
+</div>
+<a class="text-primary font-bold hover:underline" href="packages.html">Explore All Packages</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Package Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-xl transition-all border border-outline-variant/10">
+<h3 class="text-2xl font-bold font-headline text-primary mb-2">Executive Check-up</h3>
+<p class="text-on-surface-variant text-sm mb-6">Complete health screening for busy professionals.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> 60+ Laboratory Parameters</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Cardiac Stress Test (TMT)</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Pulmonary Function Test</li>
+</ul>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-3xl font-extrabold text-on-surface">$299</span>
+<span class="text-sm text-on-surface-variant">/person</span>
+</div>
+<button class="w-full py-4 bg-surface-container-low text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition-all">Select Package</button>
+</div>
+<!-- Package Card (Active) -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-2xl transition-all border-2 border-primary relative">
+<div class="absolute -top-4 right-8 bg-primary text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Most Popular</div>
+<h3 class="text-2xl font-bold font-headline text-primary mb-2">Heart Care Pro</h3>
+<p class="text-on-surface-variant text-sm mb-6">Advanced screening for cardiac health &amp; hypertension.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Advanced Cardiac Markers</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> 2D Echo with Doppler</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Senior Cardiologist Consult</li>
+</ul>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-3xl font-extrabold text-on-surface">$450</span>
+<span class="text-sm text-on-surface-variant">/person</span>
+</div>
+<button class="w-full py-4 signature-gradient text-on-primary font-bold rounded-xl hover:opacity-90 transition-all">Book This Package</button>
+</div>
+<!-- Package Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover:shadow-xl transition-all border border-outline-variant/10">
+<h3 class="text-2xl font-bold font-headline text-primary mb-2">Senior Wellness</h3>
+<p class="text-on-surface-variant text-sm mb-6">Specialized care for patients aged 60 and above.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Bone Mineral Density Scan</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Diabetic Profiling</li>
+<li class="flex items-center gap-3 text-sm"><span class="material-symbols-outlined text-tertiary text-sm">check_circle</span> Personalized Nutrition Plan</li>
+</ul>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-3xl font-extrabold text-on-surface">$375</span>
+<span class="text-sm text-on-surface-variant">/person</span>
+</div>
+<button class="w-full py-4 bg-surface-container-low text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition-all">Select Package</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 11. Patient Testimonials -->
+<section class="px-8 py-24 bg-surface overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-20">
+<div class="lg:w-1/3">
+<h2 class="text-4xl font-extrabold font-headline text-on-surface mb-6">Voices of Healing</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">Hear from the patients who entrusted us with their care and returned home with a smile.</p>
+<div class="mt-12 flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline text-on-surface flex items-center justify-center hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined">chevron_left</span></button>
+<button class="w-12 h-12 rounded-full border border-outline text-on-surface flex items-center justify-center hover:bg-primary hover:text-white transition-all"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+</div>
+<div class="lg:w-2/3 flex gap-8 overflow-x-hidden">
+<div class="min-w-[400px] bg-surface-container-low p-10 rounded-xl relative">
+<span class="material-symbols-outlined text-primary/10 text-8xl absolute top-4 right-4" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-full bg-slate-200 overflow-hidden">
+<img alt="Home" data-alt="Close up of a smiling healthy woman after treatment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLldbkI7KOkI3QwGe_6Uy5QXlOZIfeIJszS9wPfqpXLso8VUO4lki1ZGXVvL80CJ5VQxRnMNTSlMty-EI0Jd6m7Nsph1QQZkGcAsZIMnY0T7Ee0URp1GEfsMBt5OEeePkjdHPhXwVMiD5dS6qLEaNkRr3d7Xjq9XD-xbT4MuPFcoyvQNXv_9MnZSWu0EA8kXRFQ510tLnL8fZ9RDbigaUkewulCyvUVgeSm484um8NOFzvb8pE4VvsIp7baZgbbkPdOS-bM9IErp0"/>
+</div>
+<div>
+<h6 class="font-bold">Sarah Williams</h6>
+<p class="text-xs text-on-surface-variant">Cardiac Patient</p>
+</div>
+</div>
+<p class="text-on-surface leading-relaxed italic">"The level of care I received at Clinical Sanctuary was beyond my expectations. From the nursing staff to the specialists, everyone was incredibly supportive during my recovery."</p>
+</div>
+<div class="min-w-[400px] bg-surface-container-low p-10 rounded-xl relative">
+<span class="material-symbols-outlined text-primary/10 text-8xl absolute top-4 right-4" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="flex items-center gap-4 mb-8">
+<div class="w-14 h-14 rounded-full bg-slate-200 overflow-hidden">
+<img alt="Home" data-alt="Portrait of a middle-aged man smiling and looking energetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6e4PDQ7804hkCSFZ90aZg1g8vudFyD_RwDKZQOYUnnxzras3TYzADCG3a33ja71Qhv2bdzp5Wly-DT5UZ7yArnX3gL8BrhgG0ti5rt_HRQMzHqSmSyomXLYousr0FIVEmEXlcy03B3CbUbfg5JwcGdXgCD9DHUNGnfZp-C0sPlCWOyhRntDSuYS9v4ueYjdlZw72nJBunl1MLCKJJj5TqCWdImA-lIzc7wB6Vr1_eo2fkINIt_o9pRvH7xX5eXGDCwZw0vhpGWuw"/>
+</div>
+<div>
+<h6 class="font-bold">Johnathan Blake</h6>
+<p class="text-xs text-on-surface-variant">Orthopedic Patient</p>
+</div>
+</div>
+<p class="text-on-surface leading-relaxed italic">"Modern, clean, and highly efficient. The robotic surgery for my hip replacement was a success, and I was back on my feet much faster than I ever anticipated."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 12. Latest News -->
+<section class="px-8 py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-extrabold font-headline text-on-surface mb-4">Latest Medical Updates</h2>
+<p class="text-on-surface-variant">Stay informed with medical tips, news, and health articles from our experts.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden group shadow-sm hover:shadow-lg transition-all">
+<div class="h-48 overflow-hidden">
+<img alt="Home" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Vibrant healthy food platter with fresh greens and protein representing medical nutrition advice" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcA-10qQP_540IcHkD2ayahc_4n9R3zjjVlHtxdrZoA0XQMh9tCMUOW1kJErU5YjidUD07_HB-47_YMRWE01THMIETM4Ao87AUXlD1F1QbYTuZ9Mr9UH8a5m1KoglLVbcHhbbjGK9B8y8d4FLZLkXWUZaPld7aHt6mtavTtFs5A7eeoS3nZ7MGXmy8pVM80HGHd-SAvonhUlTnta2HeIJxW9_QtyTpJ4or5UKAT1in6H_kv6EvdEpylEEjZLXcvPARPxb06yjAkcY"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-primary text-xs font-bold uppercase">Nutrition</span>
+<h3 class="text-xl font-bold font-headline group-hover:text-primary transition-colors">Dietary Habits for a Healthy Heart</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Learn about the top superfoods recommended by our cardiologists to maintain vascular health.</p>
+<a class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all" href="blog.html">Read More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden group shadow-sm hover:shadow-lg transition-all">
+<div class="h-48 overflow-hidden">
+<img alt="Home" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Abstract representation of futuristic medical technology with blue lights and microchips" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeO4PutURv8GUbD_8uoqxKmOw6Pq79S2JfLimT84xYUS8ioAVz-LIHpaS96giOjw4hndeL4Jk9vra7HnzNxKBztw4STt6HnQJrVJ0cTz4SuyKaLLvSO_P_hTihtXOOEEYcWyTe-8zb21zTekNihBcfpyh_Xenty__zPMbuZ9U-ItR1dgqG4Bs761eKmFHrcmYWruzjB21Idj22O1EFK-Ah664YgDbCuI53bNSLiOBKNMHF5F-AV9OlkWicPEeKpxUnYDu7GIi-yTc"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-primary text-xs font-bold uppercase">Innovation</span>
+<h3 class="text-xl font-bold font-headline group-hover:text-primary transition-colors">Future of Robotic Surgery at Clinical Sanctuary</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Exploring how AI-assisted robotic systems are improving precision in complex neurosurgery.</p>
+<a class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all" href="blog.html">Read More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden group shadow-sm hover:shadow-lg transition-all">
+<div class="h-48 overflow-hidden">
+<img alt="Home" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A person jogging in a sunlit park during autumn representing holistic health and lifestyle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApoOsvTzk4soZ6vbcrRjyS_mwc9rHPLfCsPGRO0xXUSWc5vz_9geYUlwWpurCAOaxdLysVgwzutSL2L7RSeWdtLLHK301dlOHyka2yQ2VW4zmOJoRG-65f9ExnnXJIiC8aRugJVcWjg1T-OgQ6ZaCoIVcxWbP--kC-6j8qoJ4pfzgE67HaELnQGk8bEfbbN95Sl9nxsVOMKqrUArgPcT4wSY8jt5hhtHXj_gUcIZYQD4Vw_rx2Dp2HgUlJPXRm9gmhvw9OUPSTCSI"/>
+</div>
+<div class="p-6 space-y-3">
+<span class="text-primary text-xs font-bold uppercase">Lifestyle</span>
+<h3 class="text-xl font-bold font-headline group-hover:text-primary transition-colors">The Importance of Preventive Screenings</h3>
+<p class="text-sm text-on-surface-variant line-clamp-2">Why annual check-ups are the most important appointment you'll make this year.</p>
+<a class="inline-flex items-center gap-2 text-primary text-sm font-bold hover:gap-3 transition-all" href="blog.html">Read More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</article>
+</div>
+</div>
+</section>
+</main></div>
+
+<footer class="mt-20 border-t border-slate-200 bg-slate-50">
+  <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div class="space-y-4">
+      <div class="font-headline text-2xl font-extrabold tracking-tight text-blue-900">Clinical Sanctuary</div>
+      <p class="max-w-sm text-sm leading-6 text-slate-600">A polished multi-page demo website assembled from your provided page designs, now using one shared navigation, footer, and responsive behavior.</p>
+      <div class="flex gap-3">
+        <a href="contact.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">mail</span></a>
+        <a href="blog.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">public</span></a>
+        <a href="doctor-profile.html" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-blue-700 shadow-sm transition hover:-translate-y-0.5"><span class="material-symbols-outlined text-[18px]">event_available</span></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Pages</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="about.html" class="transition hover:text-blue-700">About us</a></li>
+        <li><a href="departments.html" class="transition hover:text-blue-700">Departments & services</a></li>
+        <li><a href="doctors.html" class="transition hover:text-blue-700">Doctors</a></li>
+        <li><a href="facilities.html" class="transition hover:text-blue-700">Facilities</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Explore</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li><a href="department-details.html" class="transition hover:text-blue-700">Department details</a></li>
+        <li><a href="packages.html" class="transition hover:text-blue-700">Health packages</a></li>
+        <li><a href="blog.html" class="transition hover:text-blue-700">Health blog</a></li>
+        <li><a href="contact.html" class="transition hover:text-blue-700">Contact & locations</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="font-headline text-lg font-bold text-slate-900">Contact</h3>
+      <ul class="mt-4 space-y-3 text-sm text-slate-600">
+        <li>1-800-CLINIC</li>
+        <li>support@clinicalsanctuary.demo</li>
+        <li>24/7 emergency response</li>
+        <li><a href="contact.html" class="font-semibold text-blue-700 transition hover:text-blue-800">See all locations</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-sm text-slate-500 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+      <p>© 2026 Clinical Sanctuary. Demo frontend project.</p>
+      <div class="flex flex-wrap gap-4">
+        <a href="contact.html" class="transition hover:text-blue-700">Privacy</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Terms</a>
+        <a href="contact.html" class="transition hover:text-blue-700">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
